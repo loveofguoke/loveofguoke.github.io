@@ -290,6 +290,153 @@
   ],
   "entries": [
     {
+      "title": "BugStage - Git web server and discussions board for single-maintainers",
+      "url": "https://bugstage.dev",
+      "source_id": "lobsters",
+      "published_at": "2026-11-29T03:00:00+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Verified Garbage: An experimental formally verified cryptography library",
+      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage",
+      "source_id": "lobsters",
+      "published_at": "2026-11-29T00:41:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Dere Types Explained: 12 Anime Personalities and How to Spot Them",
+      "url": "https://discuss.pytorch.org/t/dere-types-explained-12-anime-personalities-and-how-to-spot-them/226118",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-11-28T23:14:48+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Knuth: Moratorium on Bug Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T21:55:08+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T20:50:35+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Small open tabular dataset of crypto trader leaderboards (CC BY 4.0) for regression/classification practice",
+      "url": "https://discuss.pytorch.org/t/small-open-tabular-dataset-of-crypto-trader-leaderboards-cc-by-4-0-for-regression-classification-practice/226113",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-11-28T20:43:09+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "HYSo 0.2.0 – Open-source PyTorch framework for CNN construction, analysis and benchmarking",
+      "url": "https://discuss.pytorch.org/t/hyso-0-2-0-open-source-pytorch-framework-for-cnn-construction-analysis-and-benchmarking/226109",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-11-28T20:41:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+      "url": "https://yawn.net/blog/mte-for-mastodon",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T19:57:07+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Rotating bios in Matrix",
+      "url": "https://nexy.blog/2026/11/13/which-bio",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T18:53:02+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Subset Park: Shorthands",
+      "url": "https://blog.zdsmith.com/series/shorthands.html",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T17:56:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source_id": "simon",
+      "published_at": "2026-11-28T17:45:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Odin's #soa Compared With ISPC",
+      "url": "https://odin-lang.org/news/soa-and-ispc",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T17:28:16+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Spotify September Outage: What we learnt",
+      "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T16:00:29+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Atari Homebrew Awards Cancelled",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T15:50:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Classic Shift Ciphers with lens and finite-typelits",
+      "url": "https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T14:55:12+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Optimistic Update vs. Immediate Intent",
+      "url": "https://romshark.github.io/ux-immediate-intent",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T14:14:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
+      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T12:58:50+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Let me Give You Worms",
+      "url": "https://untested.sonnet.io/notes/let-me-give-you-worms",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T09:41:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
+      "source_id": "lobsters",
+      "published_at": "2026-11-28T09:19:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Using Tiny Overfit Sanity Checks Before Full Training Runs",
+      "url": "https://discuss.pytorch.org/t/using-tiny-overfit-sanity-checks-before-full-training-runs/226099",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-11-28T08:15:09+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "source_id": "simon",
+      "published_at": "2026-11-28T06:28:23+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "FastLanes: Next-gen File Format",
       "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
       "source_id": "lobsters",
@@ -315,6 +462,13 @@
       "url": "http://adrianroselli.com/2024/05/my-approach-to-alt-text.html",
       "source_id": "lobsters",
       "published_at": "2026-11-27T22:00:18+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Checklist for Keeping Small Local PyTorch Experiments Reproducible",
+      "url": "https://discuss.pytorch.org/t/checklist-for-keeping-small-local-pytorch-experiments-reproducible/226087",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-11-27T22:00:06+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1814,160 +1968,6 @@
       "source_id": "lesswrong",
       "published_at": "2026-11-13T01:10:37+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "llm-gemini 0.37",
-      "url": "https://simonwillison.net/2026/Nov/12/llm-gemini",
-      "source_id": "simon",
-      "published_at": "2026-11-12T22:55:19+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "adambridge: drop-in AdamW that offloads optimizer state to CPU (7B full FT on 24GB)",
-      "url": "https://discuss.pytorch.org/t/adambridge-drop-in-adamw-that-offloads-optimizer-state-to-cpu-7b-full-ft-on-24gb/225857",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-12T18:32:12+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Hiring: Agentic Python Engineer @ Evaboot | Remote (anywhere) | Full-time | $60-120K USD/year",
-      "url": "https://discuss.pytorch.org/t/hiring-agentic-python-engineer-evaboot-remote-anywhere-full-time-60-120k-usd-year/225853",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-12T14:31:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Gemini Decisions API",
-      "url": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api",
-      "source_id": "simon",
-      "published_at": "2026-11-11T22:03:25+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "aws-emulator",
-      "url": "https://simonwillison.net/2026/Nov/11/aws-emulator",
-      "source_id": "simon",
-      "published_at": "2026-11-11T21:18:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Browse tools.simonwillison.net by tag",
-      "url": "https://simonwillison.net/2026/Nov/11/tools-tags",
-      "source_id": "simon",
-      "published_at": "2026-11-11T18:42:50+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "llm 0.37.2",
-      "url": "https://simonwillison.net/2026/Nov/11/llm",
-      "source_id": "simon",
-      "published_at": "2026-11-11T17:19:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Anthropic's IPO roadshow video",
-      "url": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow",
-      "source_id": "simon",
-      "published_at": "2026-11-11T15:11:59+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "llm-gemini 0.36",
-      "url": "https://simonwillison.net/2026/Nov/10/llm-gemini",
-      "source_id": "simon",
-      "published_at": "2026-11-10T20:09:44+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "yabi-torch: a stiff, differentiable ODE solver for PyTorch",
-      "url": "https://discuss.pytorch.org/t/yabi-torch-a-stiff-differentiable-ode-solver-for-pytorch/225817",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-10T18:25:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
-      "url": "https://simonwillison.net/2026/Nov/10/muse-ember",
-      "source_id": "simon",
-      "published_at": "2026-11-10T07:28:21+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Quoting Prompting Claude Fable 5.2",
-      "url": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52",
-      "source_id": "simon",
-      "published_at": "2026-11-10T05:34:14+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Yonkers Rises",
-      "url": "https://simonwillison.net/2026/Nov/10/yonkers-rises",
-      "source_id": "simon",
-      "published_at": "2026-11-10T03:53:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Some Memories of Early Anthropic",
-      "url": "https://www.lesswrong.com/posts/9PiLfo6iQbbDWFHv7/some-memories-of-early-anthropic",
-      "source_id": "lesswrong",
-      "published_at": "2026-11-08T21:51:27+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Denoising before upscaling: why the order matters for compressed video",
-      "url": "https://discuss.pytorch.org/t/denoising-before-upscaling-why-the-order-matters-for-compressed-video/225799",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-08T21:24:27+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "I did a meditation and it sort of changed my personality?!",
-      "url": "https://www.benkuhn.net/meditation",
-      "source_id": "benkuhn",
-      "published_at": "2026-11-08T00:00:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Mitigating hallucination by decoupling extraction (deterministic scoring) from generation — architecture feedback?",
-      "url": "https://discuss.pytorch.org/t/mitigating-hallucination-by-decoupling-extraction-deterministic-scoring-from-generation-architecture-feedback/225776",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-06T15:24:21+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Handle Incremental Video Dataset Updates in PyTorch?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-handle-incremental-video-dataset-updates-in-pytorch/225769",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-06T08:20:54+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Towards understanding score-seeking in LLMs",
-      "url": "https://www.lesswrong.com/posts/CDMozTX7ShiqbFLrf/towards-understanding-score-seeking-in-llms-1",
-      "source_id": "lesswrong",
-      "published_at": "2026-11-06T03:19:36+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Freelance, full remote: short to mid-term project for machine learning engineers and researchers",
-      "url": "https://discuss.pytorch.org/t/freelance-full-remote-short-to-mid-term-project-for-machine-learning-engineers-and-researchers/225757",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-05T15:44:38+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A history of backdoors (2015)",
-      "url": "https://blog.cryptographyengineering.com/2015/07/20/a-history-of-backdoors",
-      "source_id": "lobsters",
-      "published_at": "2026-11-05T01:53:17+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Declarative Dragging",
-      "url": "https://declarative-dragging.github.io",
-      "source_id": "lobsters",
-      "published_at": "2026-11-05T00:35:09+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-11-28T04:49:21.596187+00:00"
+  "collected_at": "2026-11-29T03:51:25.938316+00:00"
 }
