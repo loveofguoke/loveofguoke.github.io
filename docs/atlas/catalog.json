@@ -290,6 +290,167 @@
   ],
   "entries": [
     {
+      "title": "Trace a recursive DNS lookup in your browser",
+      "url": "https://dunin.dundns.eu",
+      "source_id": "lobsters",
+      "published_at": "2026-12-01T11:56:10+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "AI is Now Smarter than Me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-01T10:39:13+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
+      "url": "https://adventofcve.com",
+      "source_id": "lobsters",
+      "published_at": "2026-12-01T09:14:30+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Is RSA in Jeopardy?",
+      "url": "https://lobste.rs/s/jsq2jy/is_rsa_jeopardy",
+      "source_id": "lobsters",
+      "published_at": "2026-12-01T09:07:11+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T23:04:07+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Advent of Proof 2026 Edition",
+      "url": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T22:07:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Now It Can Be Told",
+      "url": "https://scottaaronson.blog?p=10405",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T20:51:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "source_id": "simon",
+      "published_at": "2026-11-30T19:57:27+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Red light wand near a home server rack — any real interference risk?",
+      "url": "https://discuss.pytorch.org/t/red-light-wand-near-a-home-server-rack-any-real-interference-risk/226140",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-11-30T18:15:16+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Hiring: Software Developer Intern (Tech Internship, Python/AI/Data tracks) - Nestack Technologies, Hyderabad (on-site)",
+      "url": "https://discuss.pytorch.org/t/hiring-software-developer-intern-tech-internship-python-ai-data-tracks-nestack-technologies-hyderabad-on-site/226138",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-11-30T18:03:26+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://www.usb2shell.com",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T17:34:10+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How Immutable is Your Immutable Root of Trust?",
+      "url": "https://danielmangum.com/posts/how-immutable-rot",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T17:21:22+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T16:55:17+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+      "url": "https://www.cs.cmu.edu/learn/index",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T16:40:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T15:52:24+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What formal verification is in reality",
+      "url": "https://formalverification.fail",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T14:32:23+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T13:58:44+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T12:52:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T12:18:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "My website is now its own social media account",
+      "url": "https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T11:25:14+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T10:16:45+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/pupf4s/what_are_you_doing_this_week",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T09:50:46+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "You can use Touch ID for sudo",
+      "url": "https://modulovalue.com/blog/touch-id-for-sudo",
+      "source_id": "lobsters",
+      "published_at": "2026-11-30T09:30:27+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "“This message has been on the screen for almost two hours now.”",
       "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now",
       "source_id": "lobsters",
@@ -1270,6 +1431,13 @@
       "status": "feed-candidate"
     },
     {
+      "title": "llm-glm 0.1",
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm",
+      "source_id": "simon",
+      "published_at": "2026-11-23T20:19:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "UQ researchers send an unblockable message using gravity",
       "url": "https://news.uq.edu.au/2026-11-uq-researchers-send-unblockable-message-using-gravity",
       "source_id": "lobsters",
@@ -1800,174 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-11-19T13:07:34+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Mutex poisoning is not for everyone",
-      "url": "https://bertptrs.nl/2026/11/16/mutex-poisoning-is-not-for-everyone.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-19T13:01:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Ruby2Shell (GHSA-34m4-m9fh-gqp5)",
-      "url": "https://verialabs.com/ruby2shell",
-      "source_id": "lobsters",
-      "published_at": "2026-11-19T10:50:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "PHP 8.6 Release Announcement",
-      "url": "https://www.php.net/releases/8.6/en.php",
-      "source_id": "lobsters",
-      "published_at": "2026-11-19T10:17:55+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Validating a High-Performance Cloud Object Store with Lightweight Formal Methods",
-      "url": "https://dl.acm.org/doi/10.1145/3830418.3843899",
-      "source_id": "lobsters",
-      "published_at": "2026-11-19T08:53:43+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Distributed, high-performance blob storage on SQLite",
-      "url": "https://zerodha.tech/blog/high-performance-distributed-blob-storage",
-      "source_id": "lobsters",
-      "published_at": "2026-11-19T08:37:13+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How To Get A Friend To Leave An Abusive Relationship",
-      "url": "https://www.lesswrong.com/posts/2xaen4jJdnksfkCJx/how-to-get-a-friend-to-leave-an-abusive-relationship",
-      "source_id": "lesswrong",
-      "published_at": "2026-11-19T04:17:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "llm-gemini 0.38",
-      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini",
-      "source_id": "simon",
-      "published_at": "2026-11-18T23:59:20+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release (18 Nov 2026)",
-      "url": "https://www.php.net/index.php",
-      "source_id": "lobsters",
-      "published_at": "2026-11-18T19:44:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-arrows 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows",
-      "source_id": "simon",
-      "published_at": "2026-11-18T17:09:59+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How I made a custom game engine for Satelital",
-      "url": "https://spectralorbit.com/blog/satelital_game_engine",
-      "source_id": "lobsters",
-      "published_at": "2026-11-18T16:39:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Quoting Daniel Stenberg",
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg",
-      "source_id": "simon",
-      "published_at": "2026-11-18T15:58:27+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "nginx2root",
-      "url": "https://xint.io/blog/nginx2root-remote-code-execution",
-      "source_id": "lobsters",
-      "published_at": "2026-11-18T15:28:56+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The PSF end-of-year fundraiser",
-      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser",
-      "source_id": "simon",
-      "published_at": "2026-11-18T14:44:48+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Build provenance and component/notice evidence for one exact Torch CPU wheel",
-      "url": "https://discuss.pytorch.org/t/build-provenance-and-component-notice-evidence-for-one-exact-torch-cpu-wheel/225950",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-18T14:33:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Java4Shell is a reason to use Java",
-      "url": "https://mccue.dev/pages/11-18-26-java4shell",
-      "source_id": "lobsters",
-      "published_at": "2026-11-18T14:21:42+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Windows 11 collects data on which coding agents and dev tools you use",
-      "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry",
-      "source_id": "lobsters",
-      "published_at": "2026-11-18T11:57:46+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Codeberg's domain suddenly disappeared from their account, site is unreachable",
-      "url": "https://social.anoxinon.de/@Codeberg/117636454915265360",
-      "source_id": "lobsters",
-      "published_at": "2026-11-18T08:51:09+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Seeking collaborators (unpaid, portfolio): AI engineering & AI safety evaluation on public water-utility data",
-      "url": "https://discuss.pytorch.org/t/seeking-collaborators-unpaid-portfolio-ai-engineering-ai-safety-evaluation-on-public-water-utility-data/225941",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-18T03:41:47+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "External sandboxes for coding agents",
-      "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents",
-      "source_id": "simon",
-      "published_at": "2026-11-17T22:52:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-      "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol",
-      "source_id": "simon",
-      "published_at": "2026-11-17T22:38:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-      "url": "https://simonwillison.net/2026/Nov/17/datasette-lite",
-      "source_id": "simon",
-      "published_at": "2026-11-17T16:48:33+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Announcing dataplan: An Industrial-Grade, Air-Gapped Synthetic Data Generation Engine for PyTorch Fine-Tuning",
-      "url": "https://discuss.pytorch.org/t/announcing-dataplan-an-industrial-grade-air-gapped-synthetic-data-generation-engine-for-pytorch-fine-tuning/225925",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-17T08:18:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Detect Near-Duplicate Video Samples Before PyTorch Training?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-detect-near-duplicate-video-samples-before-pytorch-training/225924",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-17T06:39:24+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Quoting Go Proverbs",
-      "url": "https://simonwillison.net/2026/Nov/17/go-proverbs",
-      "source_id": "simon",
-      "published_at": "2026-11-17T06:16:26+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-11-30T04:22:57.158223+00:00"
+  "collected_at": "2026-12-01T11:58:34.327773+00:00"
 }
