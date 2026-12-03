@@ -290,6 +290,195 @@
   ],
   "entries": [
     {
+      "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
+      "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T20:56:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "url": "https://lr0.org/blog/p/winxp",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T19:04:00+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
+      "url": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T18:47:42+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T18:37:43+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "WebGPU - Futhark on your GPU in your browser",
+      "url": "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T17:57:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A Correctness Approach for Modern Systems Software",
+      "url": "https://brooker.co.za/blog/2026/11/30/correctness",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T17:31:16+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "2027 Gem Fellowship: Applications are Open",
+      "url": "https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T17:22:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Why x86 is unfathomably bloated",
+      "url": "https://oxetene.net/why-x86-is-unfathomably-bloated",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T17:15:25+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Behind the tools that made Thief and System Shock",
+      "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T16:12:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What Could Object Pascal Look Like in 2030?",
+      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T16:04:45+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Demise of Deno",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T15:23:49+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "An email, calendar, and contacts all-in-one engine is exciting, actually",
+      "url": "https://ergaster.org/thoughts/pimalaya-first-stable-release",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T14:40:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "1.1.1.1 is a palindrome",
+      "url": "https://cachebag.sh/journal/palindrome",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T13:56:27+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "I realized that Mitos looks like an appealing successor to Helix",
+      "url": "https://ergaster.org/thoughts/mitos-helix-successor",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T13:05:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "tabnet: an intranet you join by opening a tab",
+      "url": "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T11:25:04+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "NixOS 26.11 released",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T10:40:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Proof-Oriented Programming in Verus vs. Lean",
+      "url": "https://willcrichton.net/notes/verus-lean-bitset",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T05:08:23+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+      "source_id": "simon",
+      "published_at": "2026-12-03T05:06:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T03:49:09+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "HTML esoterica - en-GB vs en_GB",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T02:49:30+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A Collision for 38-Step SHA-256",
+      "url": "https://eprint.iacr.org/2026/2913",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T01:33:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts",
+      "source_id": "simon",
+      "published_at": "2026-12-02T23:59:03+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A cat-belling problem for FDT",
+      "url": "https://www.lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt",
+      "source_id": "lesswrong",
+      "published_at": "2026-12-02T22:44:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "NixOS specialisations",
+      "url": "https://nobe4.fr/posts/nixos-specialisations",
+      "source_id": "lobsters",
+      "published_at": "2026-12-02T22:38:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-02T22:25:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Covenant Biosciences is hiring founding ML and computational leads (remote, equity)",
+      "url": "https://discuss.pytorch.org/t/covenant-biosciences-is-hiring-founding-ml-and-computational-leads-remote-equity/226177",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-02T20:44:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette",
+      "source_id": "simon",
+      "published_at": "2026-12-02T20:09:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Manually Creating a ZFS Pool From Mismatched Drives",
       "url": "https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives",
       "source_id": "lobsters",
@@ -1779,195 +1968,6 @@
       "source_id": "simon",
       "published_at": "2026-11-23T00:37:20+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "datasette 1.0a44",
-      "url": "https://simonwillison.net/2026/Nov/23/datasette",
-      "source_id": "simon",
-      "published_at": "2026-11-23T00:00:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "GitHub Actions accepts invalid YAML",
-      "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T21:49:18+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Testing Terraform with AWS Emulator",
-      "url": "https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T21:44:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "I am a beginner",
-      "url": "https://discuss.pytorch.org/t/i-am-a-beginner/226023",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-22T20:24:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Gliver completes the Guix desktop",
-      "url": "https://dustycloud.org/blog/gliver-completes-the-guix-desktop",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T20:10:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Select Styling Specimens",
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling",
-      "source_id": "simon",
-      "published_at": "2026-11-22T19:45:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "scriptura: a cozy corner for your scripts",
-      "url": "https://alanpearce.eu/post/scriptura",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T19:13:26+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Calculate radio link placement and node amount for your city's mesh network",
-      "url": "https://meshcoveragecalculator.lalala.ing",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T18:17:44+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Falsehoods Programmers Believe About ATProto",
-      "url": "https://reiver.link/atproto/falsehoods-programmers-believe",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T16:37:12+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What If Netscape Did SSL the HTTP Way?",
-      "url": "https://owl.billpg.com/what-if-netscape-did-ssl-the-http-way",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T14:48:20+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Fixing Google’s Feedburner problem, and caching that half works",
-      "url": "https://joshua.hu/fixing-google-feedburner-cache-problem-atom-rss",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T12:30:56+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T02:03:46+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "GhostScript CVE 2026-125396: \"Upload2Shell\"",
-      "url": "https://pwn.ai/upload2shell/research.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T00:52:23+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "NixOS bring-up on an Alibaba RISC-V board",
-      "url": "https://feyor.sh/blog/nixos-bringup-on-an-alibaba-riscv-board",
-      "source_id": "lobsters",
-      "published_at": "2026-11-22T00:30:07+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Muru",
-      "url": "https://simonwillison.net/2026/Nov/21/muru",
-      "source_id": "simon",
-      "published_at": "2026-11-21T23:56:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "port scanning for mojang",
-      "url": "https://sipacid.com/blog/port-scanning-for-mojang",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T23:40:51+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Advice for the next 100 Rust GUIs",
-      "url": "https://linebender.org/blog/next-100-guis",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T23:10:07+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How I Got Postgres into a Single Binary",
-      "url": "https://progrium.xyz/articles/2026/single-binary-postgres",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T19:32:22+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How 2 Security Research (MLG)",
-      "url": "https://www.youtube.com/watch?v=dXQ_9WN6KLQ",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T16:57:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "TODOs JJ Style",
-      "url": "https://bwc9876.dev/blog/jj_todo",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T15:17:18+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "My Monitor Was Cutting My Download Speed by 75%",
-      "url": "https://blog.tymscar.com/posts/studiodisplayethernet",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T15:03:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "C++26 is done (again)! — Trip report: November 2026 ISO C++ standards meeting (Búzios, Brazil)",
-      "url": "https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T13:57:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Probabilistic data structures in Go, part 2",
-      "url": "https://antonz.org/probabilistic-data-structures-2",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T13:18:02+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Microsoft 365 Outage - Post Incident Report",
-      "url": "https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T12:22:47+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Changes on freedesktop.org",
-      "url": "https://blog.tenstral.net/2026/11/new-fdo-website.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T11:41:23+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "From Skiplists to B+ Trees: Making Valkey Sorted Sets More Memory Efficient",
-      "url": "https://valkey.io/blog/from-skiplist-to-b+tree",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T04:31:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Slopstrap: Make your site look hastily vibecoded",
-      "url": "https://slopstrap.mikelacher.com/l",
-      "source_id": "lobsters",
-      "published_at": "2026-11-21T00:46:40+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-02T18:21:39.628834+00:00"
+  "collected_at": "2026-12-03T22:11:44.320856+00:00"
 }
