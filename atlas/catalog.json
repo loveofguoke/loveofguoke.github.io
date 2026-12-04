@@ -290,10 +290,87 @@
   ],
   "entries": [
     {
+      "title": "Streaming WebDataset and LeRobot Data into a PyTorch DataLoader for Multimodal Training",
+      "url": "https://discuss.pytorch.org/t/streaming-webdataset-and-lerobot-data-into-a-pytorch-dataloader-for-multimodal-training/226197",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-04T08:13:56+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Your phone is a Kubernetes node",
+      "url": "https://fzakaria.com/2026/11/27/your-phone-is-a-kubernetes-node",
+      "source_id": "lobsters",
+      "published_at": "2026-12-04T06:30:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "GPU Out of Memory Error During Training with Large Batch Sizes in PyTorch 2.0",
+      "url": "https://discuss.pytorch.org/t/gpu-out-of-memory-error-during-training-with-large-batch-sizes-in-pytorch-2-0/226194",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-04T06:05:12+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+      "source_id": "lobsters",
+      "published_at": "2026-12-04T05:40:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "source_id": "lobsters",
+      "published_at": "2026-12-04T04:33:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "from paper to screen: HarfBuzz and the shaping of digital text",
+      "url": "https://behdad.org/doc/from-paper-to-screen.pdf",
+      "source_id": "lobsters",
+      "published_at": "2026-12-04T03:32:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+      "source_id": "simon",
+      "published_at": "2026-12-03T23:59:21+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T22:42:18+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T22:33:57+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
       "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts",
       "source_id": "lobsters",
       "published_at": "2026-12-03T20:56:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra",
+      "source_id": "lobsters",
+      "published_at": "2026-12-03T19:21:28+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql",
+      "source_id": "simon",
+      "published_at": "2026-12-03T19:04:57+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1891,83 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-11-23T16:10:59+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Held together by spare time: Reviving wiki.alpinelinux.org during PHP2Shell",
-      "url": "https://lambdacreate.com/posts/held-together-by-spare-time",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T15:16:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Reverse Engineering a Board Game",
-      "url": "https://wuemeli.com/blog/reversing-hitster-game",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T15:01:37+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Quality IMAP, Part 2: Mailbox Concurrency",
-      "url": "https://aerogramme.deuxfleurs.fr/blog/2026-quality-imap-part-2",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T11:05:08+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Simple Sudoku Solver in Verilog",
-      "url": "https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIII%3A_Verilog.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T10:40:21+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What are you doing this week?",
-      "url": "https://lobste.rs/s/t8c4vj/what_are_you_doing_this_week",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T10:37:34+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Normalize Action Labels Across Different Robot Platforms in PyTorch?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-normalize-action-labels-across-different-robot-platforms-in-pytorch/226027",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-23T08:09:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "On self-healing code and the obvious issue (2023)",
-      "url": "https://gynvael.coldwind.pl?id=766",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T07:46:17+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Signal is Serious About Protecting Your Privacy",
-      "url": "https://signal.org/blog/protecting-your-privacy",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T07:44:09+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Good morning and welcome to my idea of a new web",
-      "url": "https://dave.writersweb.org/index.md",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T03:15:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "De-fanging dangerous triggers in GitHub Actions across an organization",
-      "url": "https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-23T03:02:13+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-charts 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/23/datasette-charts",
-      "source_id": "simon",
-      "published_at": "2026-11-23T00:37:20+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-03T22:11:44.320856+00:00"
+  "collected_at": "2026-12-04T11:36:22.326032+00:00"
 }
