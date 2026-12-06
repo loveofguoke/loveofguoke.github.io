@@ -290,6 +290,118 @@
   ],
   "entries": [
     {
+      "title": "Pico, the world's fastest JavaScript signals library",
+      "url": "https://isograph.dev/blog/2026/12/03/building-the-worlds-fastest-signals-library",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T03:57:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "source_id": "simon",
+      "published_at": "2026-12-05T23:57:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "source_id": "simon",
+      "published_at": "2026-12-05T23:12:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Why we fail to build software",
+      "url": "https://www.youtube.com/watch?v=vwCx2FraWYg",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T22:41:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T21:54:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Minisign 2 is here",
+      "url": "https://00f.net/2026/12/04/minisign2",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T21:49:17+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "addEventListener discards duplicates",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32?p=112926%2F",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T20:14:36+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "source_id": "simon",
+      "published_at": "2026-12-05T18:13:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Metronomes in JavaScript (2019)",
+      "url": "https://meowni.ca/posts/metronomes",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T17:50:49+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Capitulation Address: Realise Software for Social Need",
+      "url": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T17:09:10+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T15:55:08+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T13:59:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Software purpose built for Nix",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T07:57:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Snapshot tests in Gleam: smarter testing, less work",
+      "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+      "source_id": "lobsters",
+      "published_at": "2026-12-05T07:20:33+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "source_id": "simon",
+      "published_at": "2026-12-05T06:14:18+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How Do You Balance Simulated and Real Robot Data in a PyTorch DataLoader?",
+      "url": "https://discuss.pytorch.org/t/how-do-you-balance-simulated-and-real-robot-data-in-a-pytorch-dataloader/226206",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-05T05:40:56+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
       "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding",
       "source_id": "lobsters",
@@ -378,6 +490,13 @@
       "url": "https://lume.land/blog/posts/lume-4",
       "source_id": "lobsters",
       "published_at": "2026-12-04T18:05:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser",
+      "url": "https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser",
+      "source_id": "lobsters",
+      "published_at": "2026-12-04T17:56:41+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1849,125 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-11-24T18:37:29+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Fund browser-grade certificate checking for every TLS client",
-      "url": "https://upki.rustls.dev/funding.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T18:27:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Per Vognsen on the effect of AVX-512 on lexing and parsing",
-      "url": "https://mastodon.social/@pervognsen/117668394962974183",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T18:11:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Beyond Linux: A Journey Through the Open Source Ecosystem",
-      "url": "https://it-notes.dragas.net/2026/11/17/beyond-linux-a-journey-through-the-open-source-ecosystem",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T17:45:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
-      "source_id": "simon",
-      "published_at": "2026-11-24T16:53:59+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "SeaStore: Redesigning Ceph’s Storage Backend for CPU-Efficient NVMe Performance",
-      "url": "https://dl.acm.org/doi/10.1145/3828523.3857112",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T16:35:47+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Nightmare mode: simulating disk failures",
-      "url": "https://antithesis.com/blog/2026/nightmare-mode",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T16:26:44+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "I checked Clojure's core with Lean and found 17 unreported bugs",
-      "url": "https://s.conao3.com/blog/2026/e4f733",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T15:22:24+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Security incident on Hex.pm",
-      "url": "https://hex.pm/blog/security-incident-on-hexpm",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T14:52:19+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "iTerm2 Arbitrary Command Execution via Kitty Image Protocol APC Response Injection",
-      "url": "https://ii4gsp.github.io/iterm2-rce",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T14:06:14+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Use flash-linear-attention on sm_70 GPU",
-      "url": "https://discuss.pytorch.org/t/use-flash-linear-attention-on-sm-70-gpu/226039",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-24T13:41:10+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Bypassing iOS Safari 60 FPS Limit",
-      "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T10:35:19+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Pacing AI via Compute Reallocation",
-      "url": "https://www.lesswrong.com/posts/dBEDh2WeZfhuiDnJ5/pacing-ai-via-compute-reallocation",
-      "source_id": "lesswrong",
-      "published_at": "2026-11-24T07:43:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "2035 came early",
-      "url": "https://fzakaria.com/2026/11/23/2035-came-early",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T06:30:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-charts 0.2a1",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2",
-      "source_id": "simon",
-      "published_at": "2026-11-24T06:07:19+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-charts 0.2a0",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts",
-      "source_id": "simon",
-      "published_at": "2026-11-24T04:24:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-agent 0.7a1",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent",
-      "source_id": "simon",
-      "published_at": "2026-11-24T03:45:57+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Structure Evaluation Metrics for Closed-Loop VLA Policies?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-structure-evaluation-metrics-for-closed-loop-vla-policies/226036",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-24T02:22:09+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-05T04:34:35.177573+00:00"
+  "collected_at": "2026-12-06T04:07:36.502220+00:00"
 }
