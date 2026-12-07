@@ -290,6 +290,132 @@
   ],
   "entries": [
     {
+      "title": "ZX-Codec 1.0: Open-core lossless image/video DataLoader benchmarked on A100 & RTX 5080",
+      "url": "https://discuss.pytorch.org/t/zx-codec-1-0-open-core-lossless-image-video-dataloader-benchmarked-on-a100-rtx-5080/226222",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-07T02:09:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "CreateSong: text prompt to full song with AI vocals (open for feedback)",
+      "url": "https://discuss.pytorch.org/t/createsong-text-prompt-to-full-song-with-ai-vocals-open-for-feedback/226220",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-07T02:08:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Avent of TinyGo: //go:inline",
+      "url": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
+      "source_id": "lobsters",
+      "published_at": "2026-12-07T02:04:23+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "NixOS is not just a distro — it's a manifesto",
+      "url": "https://r1w1s1.github.io/articles/nixos-manifesto",
+      "source_id": "lobsters",
+      "published_at": "2026-12-07T01:26:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Create your own TLA+ tools",
+      "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T23:25:42+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "source_id": "simon",
+      "published_at": "2026-12-06T21:40:29+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T21:35:36+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Expert commentaries on AI-generated mathematical proofs",
+      "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T20:37:24+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What are the filter / map / reduce of error handling?",
+      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T18:51:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+      "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T16:56:33+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "For random numbers on the GPU, encrypt a counter",
+      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T15:03:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
+      "url": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T14:27:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Programming Domain Warping: Water, Fire and everything in between",
+      "url": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T12:24:28+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T11:46:49+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How we sped up Forester by 10x",
+      "url": "https://www.forester-notes.org/K9UX",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T10:25:27+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
+      "url": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T08:32:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Embedded Rust from Scratch",
+      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T06:52:30+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Aseprite Model Maker 3D",
+      "url": "https://puszke.itch.io/asepritemodelmaker",
+      "source_id": "lobsters",
+      "published_at": "2026-12-06T06:13:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Pico, the world's fastest JavaScript signals library",
       "url": "https://isograph.dev/blog/2026/12/03/building-the-worlds-fastest-signals-library",
       "source_id": "lobsters",
@@ -297,7 +423,7 @@
       "status": "feed-candidate"
     },
     {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
       "source_id": "simon",
       "published_at": "2026-12-05T23:57:34+00:00",
@@ -1842,132 +1968,6 @@
       "source_id": "simon",
       "published_at": "2026-11-25T18:16:50+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Update on a security incident involving 1Password’s backend systems",
-      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T17:43:13+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Issue report: PyTorch Inductor CUDA graph break bug (ref: GitHub issue #127975)",
-      "url": "https://discuss.pytorch.org/t/issue-report-pytorch-inductor-cuda-graph-break-bug-ref-github-issue-127975/226053",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-25T14:32:43+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "October in Servo: video captions and inert content",
-      "url": "https://servo.org/blog/2026/11/25/october-in-servo",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T14:31:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Getting old Java phones online again",
-      "url": "https://antcating.github.io/2026/11/23/getting-old-java-phones-online-again.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T13:28:55+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T13:09:22+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Taking over US Treasury subdomains for $3 each",
-      "url": "https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T10:27:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Track Dataset Revisions and Data Quality in PyTorch Training?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-track-dataset-revisions-and-data-quality-in-pytorch-training/226048",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-25T06:52:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Marginalia Search, Money, C++, Rust, AI, stuff",
-      "url": "https://www.marginalia.nu/log/a_141_marginalia_update",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T06:20:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Abolish Lock Poisoning",
-      "url": "https://lucumr.pocoo.org/2026/11/25/poisoning",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T05:10:37+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Showing a MessageBox from kernel-mode",
-      "url": "https://vollragm.github.io/posts/kernel-message-box",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T04:23:25+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Matrix Multiplication is Θ(n^2.25)",
-      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T03:15:59+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "FRSTPM, a completely useless 80287 instruction?",
-      "url": "https://www.os2museum.com/wp/a-completely-useless-instruction",
-      "source_id": "lobsters",
-      "published_at": "2026-11-25T02:04:56+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A faster algorithm for extracting hexadecimal digits of π",
-      "url": "https://www.stylewarning.com/posts/faster-digit-extraction",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T23:53:03+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "From formal verification to bug-finding in CHERIoT",
-      "url": "https://cheriot.org/verification/2026/11/24/griotte-verification-effort.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T23:52:41+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Pokemon Childhood Version: A romhack where Mew is under the truck",
-      "url": "https://wheybags.com/blog/pokemon_childhood_version.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T23:14:50+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Three LLM inflection points in twelve months",
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points",
-      "source_id": "simon",
-      "published_at": "2026-11-24T23:02:07+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Why there are still no non-WebKit browsers on iOS",
-      "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T22:28:27+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "url": "https://progrium.github.io/9ux",
-      "source_id": "lobsters",
-      "published_at": "2026-11-24T18:37:29+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-06T04:07:36.502220+00:00"
+  "collected_at": "2026-12-07T04:23:38.765402+00:00"
 }
