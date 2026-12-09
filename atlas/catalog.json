@@ -290,6 +290,181 @@
   ],
   "entries": [
     {
+      "title": "How Do You Filter Uncertain Annotations in a PyTorch Robot Dataset?",
+      "url": "https://discuss.pytorch.org/t/how-do-you-filter-uncertain-annotations-in-a-pytorch-robot-dataset/226252",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-09T06:49:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "source_id": "simon",
+      "published_at": "2026-12-09T05:52:48+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+      "source_id": "simon",
+      "published_at": "2026-12-09T04:01:29+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T03:39:36+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A homebrew 16K Sord M5 cartridge board",
+      "url": "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T03:30:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Flag runs of almost identical video frames with PyTorch",
+      "url": "https://discuss.pytorch.org/t/flag-runs-of-almost-identical-video-frames-with-pytorch/226249",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-09T03:24:02+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "source_id": "simon",
+      "published_at": "2026-12-08T23:58:28+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Making rustc faster with TPDE",
+      "url": "https://technop.org/blog/tpde",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T23:03:28+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "source_id": "simon",
+      "published_at": "2026-12-08T22:38:00+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T20:27:03+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic",
+      "source_id": "simon",
+      "published_at": "2026-12-08T19:17:25+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Inside the Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T18:49:35+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Zig, C, Rust and Go: Which One for Which Job",
+      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T18:09:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Collating variable-length video clips in PyTorch with an explicit frame mask",
+      "url": "https://discuss.pytorch.org/t/collating-variable-length-video-clips-in-pytorch-with-an-explicit-frame-mask/226242",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-08T16:41:59+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Hiring: Principal AI Inference & Performance Architect | US, Bay Area preferred",
+      "url": "https://discuss.pytorch.org/t/hiring-principal-ai-inference-performance-architect-us-bay-area-preferred/226240",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-08T16:41:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Truestar: a compiler for PyTorch models that verifies results against float64",
+      "url": "https://discuss.pytorch.org/t/truestar-a-compiler-for-pytorch-models-that-verifies-results-against-float64/226239",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-08T16:21:25+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Anneal : Formal verification for Rust programs in Lean 4",
+      "url": "https://anneal.rs",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T16:16:08+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "An open letter to web framework authors",
+      "url": "https://open-letter-web-devs.stardustdb.com",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T16:14:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Formatting code blocks in HTML",
+      "url": "https://ratfactor.com/cards/html-code-blocks",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T15:53:10+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Life in the fastlanes (2024)",
+      "url": "https://spiraldb.com/blog/life-in-the-fastlanes",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T14:09:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Incident Report: Ingestion Outage",
+      "url": "https://www.honeycomb.io/blog/incident-report-ingestion-outage",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T13:53:19+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "From Sequential to Parallel Maximum Subarray Sum",
+      "url": "https://liljedue.dk/blog/maximum-subarray-sum",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T12:55:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "System configuration",
+      "url": "https://discuss.pytorch.org/t/system-configuration/226235",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-08T10:21:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "PyTorch Python Compatability",
+      "url": "https://discuss.pytorch.org/t/pytorch-python-compatability/226232",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-08T09:14:36+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How Do You Sample Long-Tail Scenarios Without Memorizing Rare Episodes?",
+      "url": "https://discuss.pytorch.org/t/how-do-you-sample-long-tail-scenarios-without-memorizing-rare-episodes/226231",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-08T09:10:23+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Playing Whack-a-Mole with Syslinux",
       "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux",
       "source_id": "lobsters",
@@ -311,7 +486,14 @@
       "status": "feed-candidate"
     },
     {
-      "title": "Gödel’s letter to von Neumann",
+      "title": "datasette 0.65.7",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette",
+      "source_id": "simon",
+      "published_at": "2026-12-08T03:34:43+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Gödel’s letter to von Neumann (1956)",
       "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
       "source_id": "lobsters",
       "published_at": "2026-12-08T03:14:49+00:00",
@@ -329,6 +511,13 @@
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "source_id": "lobsters",
       "published_at": "2026-12-08T00:14:13+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "source_id": "lobsters",
+      "published_at": "2026-12-08T00:11:48+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1779,195 +1968,6 @@
       "source_id": "pytorch-forums",
       "published_at": "2026-11-28T08:15:09+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
-      "source_id": "simon",
-      "published_at": "2026-11-28T06:28:23+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-charts 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts",
-      "source_id": "simon",
-      "published_at": "2026-11-28T02:50:55+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "FastLanes: Next-gen File Format",
-      "url": "https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T00:12:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A Best-in-Class iOS App: The Book Series",
-      "url": "https://www.bestinclassiosapp.com",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T00:12:41+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
-      "source_id": "simon",
-      "published_at": "2026-11-27T23:57:17+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "My Approach to Alt Text (2024)",
-      "url": "http://adrianroselli.com/2024/05/my-approach-to-alt-text.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T22:00:18+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Checklist for Keeping Small Local PyTorch Experiments Reproducible",
-      "url": "https://discuss.pytorch.org/t/checklist-for-keeping-small-local-pytorch-experiments-reproducible/226087",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-27T22:00:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Proof automation in a language",
-      "url": "https://www.imperialviolet.org/2026/11/15/proofauto2.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T20:42:02+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "x86 is an octal machine",
-      "url": "https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T20:24:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Why optimistic updates are corrosive",
-      "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T20:01:50+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Objections to .php application being published on ICANN site",
-      "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T18:16:09+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Pop!_OS 26.04 LTS Has Landed",
-      "url": "https://system76.com/blog/post/pop_os-26-04-lts-has-landed",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T16:42:50+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Build your own Paint",
-      "url": "https://www.buildyourownpaint.com/en",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T16:22:36+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Hard Drive pricing has gotten bad",
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T16:15:23+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The State of Allocators in 2026 - Finally Stabilised",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T16:09:11+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What are you doing this weekend?",
-      "url": "https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T13:23:08+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Exception Best Practices",
-      "url": "https://www.well-typed.com/blog/2026/11/exception-best-practices",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T13:05:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "An Overview of Go's Tooling: Version 2",
-      "url": "https://www.alexedwards.net/blog/an-overview-of-go-tooling-v2",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T12:22:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
-      "url": "https://roboticoverlords.org/tinyhat",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T09:11:13+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Pimalaya goes stable",
-      "url": "https://blog.pimalaya.org/pimalaya-goes-stable",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T08:01:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Company Culture = Slack Emoji ÷ sqrt(Headcount)",
-      "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T07:35:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Integrate Active Learning with a PyTorch Robot Dataset?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-integrate-active-learning-with-a-pytorch-robot-dataset/226081",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-27T07:04:20+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Curb impacts of AI on programming to maintain EU sovereignty",
-      "url": "https://www.draketo.de/software/curb-ai-impact",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T07:00:03+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How do you handle model performance degradation in production with PyTorch?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-handle-model-performance-degradation-in-production-with-pytorch/226080",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-27T03:55:43+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "source_id": "lobsters",
-      "published_at": "2026-11-27T01:50:42+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
-      "source_id": "simon",
-      "published_at": "2026-11-27T00:26:17+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Human military relevance is more important than economic relevance",
-      "url": "https://www.lesswrong.com/posts/MSk9tqAmrmeasFgAZ/human-military-relevance-is-more-important-than-economic",
-      "source_id": "lesswrong",
-      "published_at": "2026-11-26T23:31:00+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-08T08:23:27.055098+00:00"
+  "collected_at": "2026-12-09T07:47:04.934174+00:00"
 }
