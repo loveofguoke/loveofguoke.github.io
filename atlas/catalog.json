@@ -290,6 +290,209 @@
   ],
   "entries": [
     {
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source_id": "lobsters",
+      "published_at": "2026-12-10T09:30:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly",
+      "url": "https://notatallshaw.dev/specifiers",
+      "source_id": "lobsters",
+      "published_at": "2026-12-10T08:14:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "source_id": "simon",
+      "published_at": "2026-12-10T07:35:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Why Nobody Made C Memory Safe, Until Now",
+      "url": "https://www.youtube.com/watch?v=_SGloEchcog",
+      "source_id": "lobsters",
+      "published_at": "2026-12-10T06:22:26+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Made by humans, for humans",
+      "url": "https://idlip.in/log/made-by-humans",
+      "source_id": "lobsters",
+      "published_at": "2026-12-10T05:38:23+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Cheerio, _pyio",
+      "url": "https://hugovk.dev/blog/2026/cheerio-pyio",
+      "source_id": "lobsters",
+      "published_at": "2026-12-10T05:31:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "This Month in Redox - November 2026",
+      "url": "https://www.redox-os.org/news/this-month-261130",
+      "source_id": "lobsters",
+      "published_at": "2026-12-10T04:19:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate",
+      "source_id": "simon",
+      "published_at": "2026-12-10T01:39:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "source_id": "simon",
+      "published_at": "2026-12-09T23:56:27+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "source_id": "simon",
+      "published_at": "2026-12-09T22:58:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "source_id": "simon",
+      "published_at": "2026-12-09T22:49:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Why UUIDs won't protect your secrets",
+      "url": "https://alexsci.com/blog/uuids-and-idor",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T22:17:42+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What type of UUID should I use? (2025)",
+      "url": "https://owl.billpg.com/what-type-of-uuid-should-i-use",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T22:11:29+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Lobsters NYC Meetup on the 11th of December",
+      "url": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T20:59:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Building a home wifi router",
+      "url": "https://www.youtube.com/watch?v=XJ351LOvpf0",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T20:51:04+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Et tu .NET?",
+      "url": "https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T20:45:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Welcome to the all new Bluefin",
+      "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T20:44:26+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Machina | Hiring 5 Engineers for January (San Francisco, In-person)",
+      "url": "https://discuss.pytorch.org/t/machina-hiring-5-engineers-for-january-san-francisco-in-person/226265",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-09T20:14:38+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Systems & Specs",
+      "url": "https://people.csail.mit.edu/rachit/post/specs",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T20:03:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "url": "https://neovim.io/news/release-0.13",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T18:36:16+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+      "url": "https://arxiv.org/abs/2612.13694",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T18:17:21+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Solving the k8s-1m Problem",
+      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T17:19:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Introducing myself, excited to contribute",
+      "url": "https://discuss.pytorch.org/t/introducing-myself-excited-to-contribute/226260",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-09T16:43:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Managing Ubuntu desktops",
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T16:40:28+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Deriving Transducers",
+      "url": "https://jnkr.tech/blog/deriving-transducers",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T15:39:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Proofs for free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T14:33:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T11:44:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What is your personal infosec setup?",
+      "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T10:38:00+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+      "url": "https://www.slcyber.io/research/nemesiis-writeup",
+      "source_id": "lobsters",
+      "published_at": "2026-12-09T08:15:30+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "How Do You Filter Uncertain Annotations in a PyTorch Robot Dataset?",
       "url": "https://discuss.pytorch.org/t/how-do-you-filter-uncertain-annotations-in-a-pytorch-robot-dataset/226252",
       "source_id": "pytorch-forums",
@@ -679,6 +882,13 @@
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
       "source_id": "simon",
       "published_at": "2026-12-07T05:33:18+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Datasette release notes to Markdown",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes",
+      "source_id": "simon",
+      "published_at": "2026-12-07T02:22:36+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1758,216 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-11-29T18:29:09+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Post-quantum cryptography is breaking government censors",
-      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T17:12:33+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Would you reconsider your Tufte CSS sidenotes?",
-      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T16:39:03+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "An exhaustive review of design tool hover areas",
-      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T16:16:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Everyone Here Is a Person",
-      "url": "https://fireborn.mataroa.blog/blog/everyone-here-is-a-person",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T15:22:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Reimplementing game servers for fun and giggles (2023)",
-      "url": "https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T14:59:19+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Go proposal tracker",
-      "url": "https://antonz.org/go-proposals",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T13:12:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
-      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T13:00:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Minimum Square Partridge Packing with MiniZinc",
-      "url": "https://zayenz.se/blog/post/minimizing-partridge-packing",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T10:40:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "AT Protocol Spaces: A Field Guide",
-      "url": "https://atproto.how/atproto-spaces-field-guide",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T07:49:03+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How I came to write THAT paper with Leslie Lamport",
-      "url": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T04:29:21+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "BugStage - Git web server and discussions board for single-maintainers",
-      "url": "https://bugstage.dev",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T03:00:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Verified Garbage: An experimental formally verified cryptography library",
-      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage",
-      "source_id": "lobsters",
-      "published_at": "2026-11-29T00:41:34+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Dere Types Explained: 12 Anime Personalities and How to Spot Them",
-      "url": "https://discuss.pytorch.org/t/dere-types-explained-12-anime-personalities-and-how-to-spot-them/226118",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-28T23:14:48+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Knuth: Moratorium on Bug Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T21:55:08+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
-      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T20:50:35+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Small open tabular dataset of crypto trader leaderboards (CC BY 4.0) for regression/classification practice",
-      "url": "https://discuss.pytorch.org/t/small-open-tabular-dataset-of-crypto-trader-leaderboards-cc-by-4-0-for-regression-classification-practice/226113",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-28T20:43:09+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "HYSo 0.2.0 – Open-source PyTorch framework for CNN construction, analysis and benchmarking",
-      "url": "https://discuss.pytorch.org/t/hyso-0-2-0-open-source-pytorch-framework-for-cnn-construction-analysis-and-benchmarking/226109",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-28T20:41:54+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
-      "url": "https://yawn.net/blog/mte-for-mastodon",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T19:57:07+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Rotating bios in Matrix",
-      "url": "https://nexy.blog/2026/11/13/which-bio",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T18:53:02+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Subset Park: Shorthands",
-      "url": "https://blog.zdsmith.com/series/shorthands.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T17:56:39+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "source_id": "simon",
-      "published_at": "2026-11-28T17:45:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Odin's #soa Compared With ISPC",
-      "url": "https://odin-lang.org/news/soa-and-ispc",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T17:28:16+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Spotify September Outage: What we learnt",
-      "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T16:00:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Atari Homebrew Awards Cancelled",
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T15:50:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Classic Shift Ciphers with lens and finite-typelits",
-      "url": "https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T14:55:12+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Optimistic Update vs. Immediate Intent",
-      "url": "https://romshark.github.io/ux-immediate-intent",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T14:14:55+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
-      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T12:58:50+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Let me Give You Worms",
-      "url": "https://untested.sonnet.io/notes/let-me-give-you-worms",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T09:41:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "So, I rewrote my game in C3",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
-      "source_id": "lobsters",
-      "published_at": "2026-11-28T09:19:47+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Using Tiny Overfit Sanity Checks Before Full Training Runs",
-      "url": "https://discuss.pytorch.org/t/using-tiny-overfit-sanity-checks-before-full-training-runs/226099",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-11-28T08:15:09+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-09T07:47:04.934174+00:00"
+  "collected_at": "2026-12-10T11:23:04.645633+00:00"
 }
