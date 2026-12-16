@@ -290,6 +290,139 @@
   ],
   "entries": [
     {
+      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T09:04:45+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How Do You Validate a Dataset Sample Before Building a PyTorch DataLoader?",
+      "url": "https://discuss.pytorch.org/t/how-do-you-validate-a-dataset-sample-before-building-a-pytorch-dataloader/226375",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-16T06:19:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "source_id": "simon",
+      "published_at": "2026-12-16T05:30:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Juggling with combinators",
+      "url": "https://www.researchgate.net/publication/254855179_Juggling_with_combinators",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T04:57:49+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "CND Aluminium – Giới thiệu công ty",
+      "url": "https://discuss.pytorch.org/t/cnd-aluminium-gi-i-thi-u-cong-ty/226373",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-16T03:57:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "I built an alternative DB ranking",
+      "url": "https://brandur.org/fragments/db-rankings",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T01:51:07+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "source_id": "simon",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Computing an inverse modulo a power of two",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two",
+      "source_id": "lobsters",
+      "published_at": "2026-12-15T23:36:43+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The one ring",
+      "url": "https://joeyh.name/blog/entry/the_one_ring",
+      "source_id": "lobsters",
+      "published_at": "2026-12-15T23:31:22+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "source_id": "simon",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "source_id": "simon",
+      "published_at": "2026-12-15T22:50:58+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "source_id": "simon",
+      "published_at": "2026-12-15T22:27:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+      "url": "https://www.namtao.com/it-s-not-wasted-data",
+      "source_id": "lobsters",
+      "published_at": "2026-12-15T22:02:29+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
+      "url": "https://maevyn.codes/open-source-inc",
+      "source_id": "lobsters",
+      "published_at": "2026-12-15T21:25:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Sanity Checks for Tensor Shapes and Deterministic Pipelines",
+      "url": "https://discuss.pytorch.org/t/sanity-checks-for-tensor-shapes-and-deterministic-pipelines/226370",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-15T18:30:21+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "T+973 by p01",
+      "url": "http://www.p01.org/T%2B973",
+      "source_id": "lobsters",
+      "published_at": "2026-12-15T18:09:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+      "url": "https://luke8086.dev/neonterm",
+      "source_id": "lobsters",
+      "published_at": "2026-12-15T17:59:09+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "building a query system",
+      "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system",
+      "source_id": "lobsters",
+      "published_at": "2026-12-15T17:05:19+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "source_id": "simon",
+      "published_at": "2026-12-15T15:58:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Big Dumb Networks",
       "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
       "source_id": "lobsters",
@@ -301,6 +434,13 @@
       "url": "https://discuss.pytorch.org/t/teaching-an-ai-new-facts-without-retraining-it-six-ideas-and-a-record-to-beat/226365",
       "source_id": "pytorch-forums",
       "published_at": "2026-12-15T15:05:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+      "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language",
+      "source_id": "lobsters",
+      "published_at": "2026-12-15T14:53:50+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1828,146 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-06T11:46:49+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "How we sped up Forester by 10x",
-      "url": "https://www.forester-notes.org/K9UX",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T10:25:27+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
-      "url": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T08:32:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Embedded Rust from Scratch",
-      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T06:52:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Aseprite Model Maker 3D",
-      "url": "https://puszke.itch.io/asepritemodelmaker",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T06:13:39+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Pico, the world's fastest JavaScript signals library",
-      "url": "https://isograph.dev/blog/2026/12/03/building-the-worlds-fastest-signals-library",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T03:57:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "source_id": "simon",
-      "published_at": "2026-12-05T23:57:34+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
-      "source_id": "simon",
-      "published_at": "2026-12-05T23:12:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Why we fail to build software",
-      "url": "https://www.youtube.com/watch?v=vwCx2FraWYg",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T22:41:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "NixOS deployment tool Colmena 0.6.0 released",
-      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T21:54:51+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Minisign 2 is here",
-      "url": "https://00f.net/2026/12/04/minisign2",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T21:49:17+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "addEventListener discards duplicates",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32?p=112926%2F",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T20:14:36+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-      "source_id": "simon",
-      "published_at": "2026-12-05T18:13:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Metronomes in JavaScript (2019)",
-      "url": "https://meowni.ca/posts/metronomes",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T17:50:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Capitulation Address: Realise Software for Social Need",
-      "url": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T17:09:10+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Steam, WebKit and the Road to Mac OS 9",
-      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T15:55:08+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T13:59:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Software purpose built for Nix",
-      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T07:57:55+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Snapshot tests in Gleam: smarter testing, less work",
-      "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
-      "source_id": "lobsters",
-      "published_at": "2026-12-05T07:20:33+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
-      "source_id": "simon",
-      "published_at": "2026-12-05T06:14:18+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Balance Simulated and Real Robot Data in a PyTorch DataLoader?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-balance-simulated-and-real-robot-data-in-a-pytorch-dataloader/226206",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-05T05:40:56+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-15T16:54:30.775187+00:00"
+  "collected_at": "2026-12-16T10:14:43.452438+00:00"
 }
