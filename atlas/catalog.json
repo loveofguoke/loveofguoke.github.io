@@ -290,6 +290,174 @@
   ],
   "entries": [
     {
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T23:51:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "MariaDB Post-Auth RCE",
+      "url": "https://brosu.dev/posts/mariadb-postauth-rce",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T23:22:38+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T22:54:22+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "source_id": "simon",
+      "published_at": "2026-12-16T22:37:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "source_id": "simon",
+      "published_at": "2026-12-16T22:17:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+      "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T21:47:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Faster Program Loading on Linux",
+      "url": "https://arxiv.org/abs/2612.23814",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T21:17:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Feed readers have design issues",
+      "url": "https://dynomight.net/feed-readers",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T21:10:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Running seven-camera Cosmos Transfer 2.5 AV on four 24 GB GPUs",
+      "url": "https://discuss.pytorch.org/t/running-seven-camera-cosmos-transfer-2-5-av-on-four-24-gb-gpus/226383",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-16T20:52:07+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Termina: a lightweight Warp-style terminal",
+      "url": "https://lyra-website.avrame.workers.dev/blog/termina",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T20:35:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T19:57:12+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "HeimdallOS: why we forked Talos Linux",
+      "url": "https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T19:45:28+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Maths Behind Face Morphing in 1991",
+      "url": "https://youtu.be/xAFb4Mo5ElQ",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T19:28:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Own Your Phone initiative",
+      "url": "https://www.ownyourphone.org",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T19:08:26+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A native API for Linux configuration: varlink + systemd",
+      "url": "https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T18:58:22+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
+      "source_id": "simon",
+      "published_at": "2026-12-16T16:35:00+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Some final thoughts for the students in my grad PL class",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T16:05:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Remote AI evaluation contracts – GPU programming and computational neuroscience ($60–120/hr equivalent)",
+      "url": "https://discuss.pytorch.org/t/remote-ai-evaluation-contracts-gpu-programming-and-computational-neuroscience-60-120-hr-equivalent/226380",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-16T16:04:25+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Post-quantum JWT and HTTP headers",
+      "url": "https://00f.net/2026/12/09/post-quantum-jwt",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T15:54:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T15:13:49+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
+      "url": "https://sigma-star.at/blog/2026/12/xenomai-intro",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T12:55:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+      "url": "https://hexagonmath.org/pdf/2612.02490v1",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T12:11:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+      "url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T11:27:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Rewriting Paperback in Rust, mostly by hand",
+      "url": "https://quin.fyi/posts/paperback-rust.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-16T11:11:30+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
       "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive",
       "source_id": "lobsters",
@@ -1800,174 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-07T13:58:27+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
-      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
-      "source_id": "lobsters",
-      "published_at": "2026-12-07T13:32:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What are you doing this week?",
-      "url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
-      "source_id": "lobsters",
-      "published_at": "2026-12-07T12:34:03+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How I Found an RCE on www.google.com",
-      "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
-      "source_id": "lobsters",
-      "published_at": "2026-12-07T11:58:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Economics be damned",
-      "url": "https://blog.happyfellow.dev/economics-be-damned",
-      "source_id": "lobsters",
-      "published_at": "2026-12-07T11:00:16+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Yes, P-256 is probably cooked",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys",
-      "source_id": "lobsters",
-      "published_at": "2026-12-07T10:03:24+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
-      "url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-07T08:50:45+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-llm 0.3a0",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
-      "source_id": "simon",
-      "published_at": "2026-12-07T07:03:41+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Does the Northwestern skin cancer study change how I should validate my own image model?",
-      "url": "https://discuss.pytorch.org/t/does-the-northwestern-skin-cancer-study-change-how-i-should-validate-my-own-image-model/226224",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-07T06:24:18+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
-      "source_id": "simon",
-      "published_at": "2026-12-07T05:33:18+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Datasette release notes to Markdown",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes",
-      "source_id": "simon",
-      "published_at": "2026-12-07T02:22:36+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "ZX-Codec 1.0: Open-core lossless image/video DataLoader benchmarked on A100 & RTX 5080",
-      "url": "https://discuss.pytorch.org/t/zx-codec-1-0-open-core-lossless-image-video-dataloader-benchmarked-on-a100-rtx-5080/226222",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-07T02:09:37+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "CreateSong: text prompt to full song with AI vocals (open for feedback)",
-      "url": "https://discuss.pytorch.org/t/createsong-text-prompt-to-full-song-with-ai-vocals-open-for-feedback/226220",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-07T02:08:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Avent of TinyGo: //go:inline",
-      "url": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
-      "source_id": "lobsters",
-      "published_at": "2026-12-07T02:04:23+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "NixOS is not just a distro — it's a manifesto",
-      "url": "https://r1w1s1.github.io/articles/nixos-manifesto",
-      "source_id": "lobsters",
-      "published_at": "2026-12-07T01:26:01+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Create your own TLA+ tools",
-      "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T23:25:42+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
-      "source_id": "simon",
-      "published_at": "2026-12-06T21:40:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The Last Human Release of SQLite",
-      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T21:35:36+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Expert commentaries on AI-generated mathematical proofs",
-      "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T20:37:24+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What are the filter / map / reduce of error handling?",
-      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T18:51:47+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
-      "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T16:56:33+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "For random numbers on the GPU, encrypt a counter",
-      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T15:03:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
-      "url": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T14:27:51+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Programming Domain Warping: Water, Fire and everything in between",
-      "url": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T12:24:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
-      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
-      "source_id": "lobsters",
-      "published_at": "2026-12-06T11:46:49+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-16T10:14:43.452438+00:00"
+  "collected_at": "2026-12-17T03:23:02.658409+00:00"
 }
