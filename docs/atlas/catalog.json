@@ -290,6 +290,188 @@
   ],
   "entries": [
     {
+      "title": "Fast ISO Week Date Algorithms",
+      "url": "https://www.benjoffe.com/fast-iso-week-date",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T03:05:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Executable PNGs for bare-metal Piet programs",
+      "url": "https://goliath32.com/blog/piet.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T03:02:59+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "source_id": "simon",
+      "published_at": "2026-12-22T23:58:27+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "source_id": "simon",
+      "published_at": "2026-12-22T23:57:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "source_id": "simon",
+      "published_at": "2026-12-22T23:53:09+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "source_id": "simon",
+      "published_at": "2026-12-22T23:49:26+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+      "url": "https://tufalabs.ai/research/tufazip",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T22:25:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T21:30:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms",
+      "url": "https://libcbench.clickhouse.com",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T20:42:13+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Meteorology: Countercyclical Diurnal Cycles",
+      "url": "https://matttproud.com/blog/posts/meteo-counter-cyclical.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T19:37:44+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Jiggle physics in Excel",
+      "url": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T19:23:25+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Only 1024 bytes to reveal your character encoding",
+      "url": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T19:15:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How do you make PyTorch experiment notebooks reproducible for collaborators?",
+      "url": "https://discuss.pytorch.org/t/how-do-you-make-pytorch-experiment-notebooks-reproducible-for-collaborators/226480",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-22T18:51:44+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Available for contract work: putting PyTorch models into production",
+      "url": "https://discuss.pytorch.org/t/available-for-contract-work-putting-pytorch-models-into-production/226477",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-22T18:22:17+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Rising Cost of Securing hyper",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T18:05:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+      "url": "https://vimeo.com/127605643",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T17:46:14+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+      "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T17:10:50+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Proofs and Prompts",
+      "url": "https://proofsandprompts.com",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T16:44:21+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "2027 will be a pivotal year for Rust",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T14:51:38+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+      "url": "https://www.alexvear.com/blog/dirigo",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T14:33:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T10:59:44+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T10:13:44+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Small Website Discoverability Crisis (2021)",
+      "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T08:52:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How Do You Apply Dataset Quality Gates Before PyTorch Training?",
+      "url": "https://discuss.pytorch.org/t/how-do-you-apply-dataset-quality-gates-before-pytorch-training/226458",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-22T05:43:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Joy of Missing Out",
+      "url": "https://luminousmen.com/post/the-joy-of-missing-out",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T05:42:17+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Curl 2026 unwrapped with graphs",
+      "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs",
+      "source_id": "lobsters",
+      "published_at": "2026-12-22T04:35:02+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Piloting a speed limit on AI self-improvement",
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
       "source_id": "lobsters",
@@ -483,6 +665,13 @@
       "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29",
       "source_id": "lobsters",
       "published_at": "2026-12-21T05:25:36+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+      "source_id": "simon",
+      "published_at": "2026-12-21T04:55:00+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1779,195 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-13T16:16:35+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Multiple Return Values, Without Boxing",
-      "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T13:51:44+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "PainterEngine",
-      "url": "https://www.painterengine.com",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T13:46:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "And now we are Rust",
-      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T08:37:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T07:51:39+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T05:20:19+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
-      "source_id": "simon",
-      "published_at": "2026-12-12T23:54:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
-      "source_id": "simon",
-      "published_at": "2026-12-12T23:35:39+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
-      "url": "https://subjective.work/blog/saenguine/en.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T23:29:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A Proof Annotation Language for C#",
-      "url": "https://risemsr.github.io/blog/2026-12-12-palcs",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T23:11:01+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "microecta: A lightweight library for enumerative program synthesis",
-      "url": "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T21:53:13+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "JXL Art Gallery – JPEG XL",
-      "url": "https://jpegxl.info/art",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T21:08:58+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Advent of NT 4",
-      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T19:49:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "We can do better than realloc",
-      "url": "https://belkadan.com/blog/2026/12/realloc",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T19:18:59+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How I compute: an opinionated nerd post for computer nerds",
-      "url": "https://carette.xyz/posts/how_do_i_compute",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T18:42:51+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "There are two kinds of theorems",
-      "url": "https://blog.plover.com/math/two-kinds-of-theorems.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T18:36:46+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "EmacsConf 2026",
-      "url": "https://www.emacsconf.org/2026",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T18:35:58+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "An offline computer fed through a webcam data diode",
-      "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T17:39:19+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Miser: an economical Common Lisp",
-      "url": "https://www.stylewarning.com/posts/miser",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T17:16:35+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Software archaeology: a hard-coded check for Hyperterminal in WinExec",
-      "url": "http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T14:54:26+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Common Lisp data structures",
-      "url": "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T13:26:46+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How US and Chinese LLMs Build on Each Other",
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-      "source_id": "raschka",
-      "published_at": "2026-12-12T12:21:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Reminder: London meetup tomorrow at 1pm",
-      "url": "https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T12:15:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Vibecoding vs Autonomy: Does agentic programming help knowledge work?",
-      "url": "https://isomorphism.xyz/blog/2026/vibecoding-vs-autonomy",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T12:03:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?",
-      "url": "https://joshua.hu/chatgpt-fail-loading-firefox",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T11:35:03+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
-      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T09:20:25+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "From MLIR Primitives to LLVM Commit Access",
-      "url": "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T06:14:37+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Zellij: Our position on Rex and Superlogical",
-      "url": "https://zellij.dev/news/rex-closed-source",
-      "source_id": "lobsters",
-      "published_at": "2026-12-12T02:55:44+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-22T04:00:34.191844+00:00"
+  "collected_at": "2026-12-23T03:27:57.864340+00:00"
 }
