@@ -290,6 +290,174 @@
   ],
   "entries": [
     {
+      "title": "Super VGA and the edge of yesterday",
+      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T03:27:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "If You Give a Module a Subtype",
+      "url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T01:50:45+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Standing on the shoulders of giants",
+      "url": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T01:45:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "source_id": "simon",
+      "published_at": "2026-12-23T23:55:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T21:50:56+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Migrating off Gmail in 14 easy steps",
+      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T21:12:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Beating optimized CUDA by 18% with ordinary Rust",
+      "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T20:32:26+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Shellvetica Font Operating System",
+      "url": "https://eieio.games/shellvetica",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T20:00:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Paged Out! Issue #10",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T19:59:45+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Best practice for a custom Dataset with variable-length sequences and DataLoader?",
+      "url": "https://discuss.pytorch.org/t/best-practice-for-a-custom-dataset-with-variable-length-sequences-and-dataloader/226502",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-23T19:36:33+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Radicle 1.11.0",
+      "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T18:58:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T17:31:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Please just email me security reports",
+      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T14:38:59+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T14:20:08+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Tree biasing in the Fidget bytecode interpreter",
+      "url": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T12:54:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T12:49:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Linn Rekursiv Story",
+      "url": "https://www.merlintec.com/old-self-interest/msg00259.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T12:30:49+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How would you label structural text patterns for a torch dataset?",
+      "url": "https://discuss.pytorch.org/t/how-would-you-label-structural-text-patterns-for-a-torch-dataset/226496",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-23T11:06:13+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "source_id": "simon",
+      "published_at": "2026-12-23T10:29:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T05:52:57+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Bloom: a (wip) design language for agentic development",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T05:29:27+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "With torch.compile, when is extra padding worth fewer recompiles?",
+      "url": "https://discuss.pytorch.org/t/with-torch-compile-when-is-extra-padding-worth-fewer-recompiles/226489",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-23T05:18:17+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+      "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-23T05:12:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Do AI-writing checkers flag clean human prose? Our data",
+      "url": "https://discuss.pytorch.org/t/do-ai-writing-checkers-flag-clean-human-prose-our-data/226488",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-23T05:01:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Fast ISO Week Date Algorithms",
       "url": "https://www.benjoffe.com/fast-iso-week-date",
       "source_id": "lobsters",
@@ -1800,174 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-14T22:52:24+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-      "source_id": "simon",
-      "published_at": "2026-12-14T22:41:58+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Apache-2.0 12-check FP64 TorchDynamo/torch.fx subgraph qualifier (60 stride/FP8 bugs caught across 15/16 OSS GPU repos)",
-      "url": "https://discuss.pytorch.org/t/apache-2-0-12-check-fp64-torchdynamo-torch-fx-subgraph-qualifier-60-stride-fp8-bugs-caught-across-15-16-oss-gpu-repos/226345",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-14T20:20:38+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "RFD 801 Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T20:18:12+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
-      "url": "https://emacsconf.org/2026/talks/canvas",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T19:51:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "UTF-8 vs. ASCII validation in Rust",
-      "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T18:37:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Training Studio – pausing and resuming short PyTorch LoRA runs on a 16 GB GPU",
-      "url": "https://discuss.pytorch.org/t/training-studio-pausing-and-resuming-short-pytorch-lora-runs-on-a-16-gb-gpu/226339",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-14T16:39:11+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How can I check which accumulation precision CUDA used for BF16 F.linear at two different row counts?",
-      "url": "https://discuss.pytorch.org/t/how-can-i-check-which-accumulation-precision-cuda-used-for-bf16-f-linear-at-two-different-row-counts/226337",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-14T16:38:25+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Cube-root attacks",
-      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T16:12:57+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What are you doing this week?",
-      "url": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T15:53:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T13:24:54+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Let's Code Like It's 1995",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/11",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T13:15:01+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Should I worry about running local AI agents after the California/OpenAI lawsuit?",
-      "url": "https://discuss.pytorch.org/t/should-i-worry-about-running-local-ai-agents-after-the-california-openai-lawsuit/226330",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-14T10:35:23+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "horb of the mivvel",
-      "url": "https://dn42.burble.com/additional/horb",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T09:48:46+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Analyzing the Buildkite incident on Nov 11, 2026",
-      "url": "https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T08:23:27+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Poor man’s dynamic derivations",
-      "url": "https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T07:37:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "goboscript is a text-based programming language that compiles to Scratch",
-      "url": "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T06:23:34+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A Language For Nobody",
-      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T06:21:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A 35B model on an 8 GB card: six ideas for the three things that hurt (loops, memory, wasted work)",
-      "url": "https://discuss.pytorch.org/t/a-35b-model-on-an-8-gb-card-six-ideas-for-the-three-things-that-hurt-loops-memory-wasted-work/226325",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-14T01:04:10+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
-      "source_id": "simon",
-      "published_at": "2026-12-13T23:45:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Starting WireGuard Interfaces Automatically with Launchd on macOS",
-      "url": "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T23:25:25+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "source_id": "simon",
-      "published_at": "2026-12-13T22:16:51+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Is xsync.Map Still Worth It After Go's sync.Map Rewrite?",
-      "url": "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T20:19:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Rust needs to decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T18:41:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Setting the DHCP DNS server on a Funbox (SoftAtHome) router",
-      "url": "https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router",
-      "source_id": "lobsters",
-      "published_at": "2026-12-13T16:16:35+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-23T03:27:57.864340+00:00"
+  "collected_at": "2026-12-24T03:32:52.564213+00:00"
 }
