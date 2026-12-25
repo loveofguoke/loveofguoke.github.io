@@ -290,6 +290,160 @@
   ],
   "entries": [
     {
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T02:58:35+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T02:30:13+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "New Floating Point Parsing/Formatting Implementation",
+      "url": "https://ziglang.org/devlog/2026",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T23:47:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T23:17:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "source_id": "simon",
+      "published_at": "2026-12-24T22:58:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "I Got an E-Ink Keychain Thing",
+      "url": "https://abhi.now/blog/an-eink-keychain-thing",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T22:47:48+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What if I told you Matrix can be 100% metadata private?",
+      "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T22:39:19+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "AI agents look a lot like malware",
+      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T22:23:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "AirDrop Me If You Can",
+      "url": "https://calif.io/research/airdrop",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T22:22:00+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "GPU Kernel and ML Systems Researcher (Research Coding Tasks) (AfterQuery, remote, $50/hr)",
+      "url": "https://discuss.pytorch.org/t/gpu-kernel-and-ml-systems-researcher-research-coding-tasks-afterquery-remote-50-hr/226512",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-24T21:15:43+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "TheA1200 from a power user's perspective",
+      "url": "https://datagubbe.se/emu1200",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T20:23:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T20:11:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Happy Holidays to you and all of your folks",
+      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T15:44:49+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Announcing Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T15:13:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Gram 3.8.0 released",
+      "url": "https://gram-editor.com/posts/release-3.8.0",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T13:23:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Rendering HTML with SXML and GNU Guile (2015)",
+      "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T13:05:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "mGBA 0.11.0",
+      "url": "https://mgba.io/2026/12/23/mgba-0.11.0",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T13:03:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "TinyExp: Single-file PyTorch experiments you can train on a CPU in under a minute",
+      "url": "https://discuss.pytorch.org/t/tinyexp-single-file-pytorch-experiments-you-can-train-on-a-cpu-in-under-a-minute/226505",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-24T12:09:02+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Futhark 1.0 released",
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T11:49:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+      "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T08:18:22+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Hundreds of papers include randomly generated data (follow-up)",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
+      "source_id": "lobsters",
+      "published_at": "2026-12-24T05:58:33+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Elasticity of substitution: an extremely underrated concept",
+      "url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
+      "source_id": "lesswrong",
+      "published_at": "2026-12-24T04:31:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Super VGA and the edge of yesterday",
       "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday",
       "source_id": "lobsters",
@@ -658,13 +812,6 @@
       "url": "https://www.inference.org.uk/dasher/Demonstrations.html",
       "source_id": "lobsters",
       "published_at": "2026-12-22T02:32:20+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "More Permissive Assignment Expression Grammar",
-      "url": "https://ziglang.org/devlog/2026",
-      "source_id": "lobsters",
-      "published_at": "2026-12-22T02:30:02+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1821,153 +1968,6 @@
       "source_id": "pytorch-forums",
       "published_at": "2026-12-15T15:05:01+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
-      "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T14:53:50+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "torch.compiler.load_cache_artifacts() does not prevent CachingAutotuner.read_best() miss and rebenchmarking",
-      "url": "https://discuss.pytorch.org/t/torch-compiler-load-cache-artifacts-does-not-prevent-cachingautotuner-read-best-miss-and-rebenchmarking/226363",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-15T14:40:03+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Better Software Conference 2026",
-      "url": "https://bettersoftwareconference.com",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T14:28:57+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "PSA: Upcoming changes to default text format in Qt",
-      "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T13:58:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "FreeBSD 15.2",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T13:41:36+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "MNT Research: AI Policy",
-      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T13:21:48+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T09:34:54+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "I Already Had OpenSSH",
-      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T09:23:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Open call: €10-€60 million programme for entrepreneurial tech and science leaders",
-      "url": "https://nadi.nl/open-call",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T05:47:22+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Exploring LUMA: A Continual Learning Architecture",
-      "url": "https://discuss.pytorch.org/t/exploring-luma-a-continual-learning-architecture/226356",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-15T04:17:13+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The Apparent End Of The Road For Oracle VirtualBox",
-      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T04:13:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Website written in both server-side and client-side TorqueScript",
-      "url": "https://serifs.website/posts/making_of.cs",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T04:00:32+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Select a Dataset Revision for PyTorch Training?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-select-a-dataset-revision-for-pytorch-training/226353",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-15T03:09:24+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T02:56:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "apfmt: A Pretty Expressive Rust formatter",
-      "url": "https://spirali.github.io/blog/apfmt",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T02:49:59+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
-      "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T02:29:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Haiku Activity & Contract Report, November 2026",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T23:59:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
-      "source_id": "simon",
-      "published_at": "2026-12-14T23:52:55+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T23:01:42+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Quoting Sarah Drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
-      "source_id": "simon",
-      "published_at": "2026-12-14T23:01:10+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "url": "https://taggart-tech.com/edge",
-      "source_id": "lobsters",
-      "published_at": "2026-12-14T22:52:24+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-24T03:32:52.564213+00:00"
+  "collected_at": "2026-12-25T03:15:43.751123+00:00"
 }
