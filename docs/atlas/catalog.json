@@ -290,6 +290,111 @@
   ],
   "entries": [
     {
+      "title": "Dev Mystery Hunt",
+      "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T18:02:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What makes a Quantum Programming Language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T17:32:22+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T16:41:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "source_id": "simon",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T15:10:08+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T15:02:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T13:56:29+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Distrobox 2.0.0 released (rewritten in Go)",
+      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T12:41:56+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "source_id": "simon",
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "My vibe-coded Go WiFi supplicant gets me online",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T08:41:55+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "ZeroTier data security incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T07:32:57+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "IRC docs and links",
+      "url": "https://ircdocs.horse",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T05:03:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Writing an ASan Runtime in Zig #0",
+      "url": "https://dzfrias.dev/blog/asan-zig-0",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T04:55:09+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Catching silent strided-view, backward-detachment, and eager-fallback bugs in custom PyTorch GPU ops (Apache-2.0 CLI)",
+      "url": "https://discuss.pytorch.org/t/catching-silent-strided-view-backward-detachment-and-eager-fallback-bugs-in-custom-pytorch-gpu-ops-apache-2-0-cli/226514",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-25T03:42:33+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Scheme Index (R7RS large + SRFIs)",
+      "url": "https://scheme-index.aartaka.me/r7rs_all.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-25T03:20:52+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Anacron was backdoored, what now",
       "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now",
       "source_id": "lobsters",
@@ -297,7 +402,7 @@
       "status": "feed-candidate"
     },
     {
-      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
       "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
       "source_id": "lobsters",
       "published_at": "2026-12-25T02:30:13+00:00",
@@ -1863,111 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-16T01:51:07+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "source_id": "simon",
-      "published_at": "2026-12-15T23:54:07+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Computing an inverse modulo a power of two",
-      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T23:36:43+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The one ring",
-      "url": "https://joeyh.name/blog/entry/the_one_ring",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T23:31:22+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
-      "source_id": "simon",
-      "published_at": "2026-12-15T22:58:14+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
-      "source_id": "simon",
-      "published_at": "2026-12-15T22:50:58+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-secrets 0.3a1",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
-      "source_id": "simon",
-      "published_at": "2026-12-15T22:27:05+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
-      "url": "https://www.namtao.com/it-s-not-wasted-data",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T22:02:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
-      "url": "https://maevyn.codes/open-source-inc",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T21:25:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Sanity Checks for Tensor Shapes and Deterministic Pipelines",
-      "url": "https://discuss.pytorch.org/t/sanity-checks-for-tensor-shapes-and-deterministic-pipelines/226370",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-15T18:30:21+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "T+973 by p01",
-      "url": "http://www.p01.org/T%2B973",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T18:09:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
-      "url": "https://luke8086.dev/neonterm",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T17:59:09+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "building a query system",
-      "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T17:05:19+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
-      "source_id": "simon",
-      "published_at": "2026-12-15T15:58:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Big Dumb Networks",
-      "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-15T15:10:21+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Teaching an AI new facts without retraining it: six ideas, and a record to beat",
-      "url": "https://discuss.pytorch.org/t/teaching-an-ai-new-facts-without-retraining-it-six-ideas-and-a-record-to-beat/226365",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-15T15:05:01+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-25T03:15:43.751123+00:00"
+  "collected_at": "2026-12-26T03:12:49.242124+00:00"
 }
