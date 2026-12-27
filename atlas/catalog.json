@@ -290,6 +290,146 @@
   ],
   "entries": [
     {
+      "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+      "url": "https://sic.pm/about/purpose",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T01:47:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "News/Merry Christmas 2026! NEVER SEEN",
+      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T01:05:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
+      "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T22:02:16+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T19:56:57+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A protocol for malleable software",
+      "url": "https://stevekrouse.com/fabric",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T19:28:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T16:40:00+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Phase-Coherent Chirp-Gabor Sequence Network (torch.complex64) with Cross-Cell Interference & Block-Diagonal Sub-Band Isolation",
+      "url": "https://discuss.pytorch.org/t/phase-coherent-chirp-gabor-sequence-network-torch-complex64-with-cross-cell-interference-block-diagonal-sub-band-isolation/226542",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-26T16:18:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Moonotype, a font that runs Lua",
+      "url": "https://moonotype.jross.dev",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T15:50:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T15:02:29+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How BART works",
+      "url": "https://gaissmai.github.io/bart",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T14:38:31+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Best practices for batching mixed-length document OCR and embedding inference pipelines on a single GPU in PyTorch 2.x",
+      "url": "https://discuss.pytorch.org/t/best-practices-for-batching-mixed-length-document-ocr-and-embedding-inference-pipelines-on-a-single-gpu-in-pytorch-2-x/226541",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-26T13:59:11+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Structuring Deterministic Validation & Audit Gates Around PyTorch Document Intelligence & Vision AI Inference",
+      "url": "https://discuss.pytorch.org/t/structuring-deterministic-validation-audit-gates-around-pytorch-document-intelligence-vision-ai-inference/226539",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-26T13:49:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Decoupling YouTube Dataset Downloads From PyTorch DataLoader & WebDataset Shards",
+      "url": "https://discuss.pytorch.org/t/decoupling-youtube-dataset-downloads-from-pytorch-dataloader-webdataset-shards/226537",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-26T13:46:59+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://alexwlchan.net/2026/static-git",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T13:41:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "10-411: Compilers for Machine Learning",
+      "url": "https://10-411.com",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T11:55:25+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Static site hosting, only slightly overengineered",
+      "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T10:22:50+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "C3 0.8.7 Released",
+      "url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T09:41:11+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "source_id": "simon",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Comparing parallel functional array languages: Programming and performance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T04:50:51+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0",
+      "source_id": "lobsters",
+      "published_at": "2026-12-26T04:30:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Dev Mystery Hunt",
       "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
       "source_id": "lobsters",
@@ -318,7 +458,7 @@
       "status": "feed-candidate"
     },
     {
-      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "source_id": "lobsters",
       "published_at": "2026-12-25T15:10:08+00:00",
@@ -350,6 +490,13 @@
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
       "source_id": "simon",
       "published_at": "2026-12-25T11:31:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "source_id": "simon",
+      "published_at": "2026-12-25T08:57:27+00:00",
       "status": "feed-candidate"
     },
     {
@@ -1821,153 +1968,6 @@
       "source_id": "pytorch-forums",
       "published_at": "2026-12-16T20:52:07+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Termina: a lightweight Warp-style terminal",
-      "url": "https://lyra-website.avrame.workers.dev/blog/termina",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T20:35:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Internet Friends",
-      "url": "https://xkcd.com/3338",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T19:57:12+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "HeimdallOS: why we forked Talos Linux",
-      "url": "https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T19:45:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The Maths Behind Face Morphing in 1991",
-      "url": "https://youtu.be/xAFb4Mo5ElQ",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T19:28:01+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Own Your Phone initiative",
-      "url": "https://www.ownyourphone.org",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T19:08:26+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A native API for Linux configuration: varlink + systemd",
-      "url": "https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T18:58:22+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
-      "source_id": "simon",
-      "published_at": "2026-12-16T16:35:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Some final thoughts for the students in my grad PL class",
-      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T16:05:15+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Remote AI evaluation contracts – GPU programming and computational neuroscience ($60–120/hr equivalent)",
-      "url": "https://discuss.pytorch.org/t/remote-ai-evaluation-contracts-gpu-programming-and-computational-neuroscience-60-120-hr-equivalent/226380",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-16T16:04:25+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Post-quantum JWT and HTTP headers",
-      "url": "https://00f.net/2026/12/09/post-quantum-jwt",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T15:54:06+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "url": "https://arxiv.org/abs/2612.23815",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T15:13:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
-      "url": "https://sigma-star.at/blog/2026/12/xenomai-intro",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T12:55:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
-      "url": "https://hexagonmath.org/pdf/2612.02490v1",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T12:11:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "When OCaml can be \"faster\" than C in another virtual memory space",
-      "url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T11:27:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Rewriting Paperback in Rust, mostly by hand",
-      "url": "https://quin.fyi/posts/paperback-rust.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T11:11:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
-      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T09:04:45+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How Do You Validate a Dataset Sample Before Building a PyTorch DataLoader?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-validate-a-dataset-sample-before-building-a-pytorch-dataloader/226375",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-16T06:19:05+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette",
-      "source_id": "simon",
-      "published_at": "2026-12-16T05:30:37+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Juggling with combinators",
-      "url": "https://www.researchgate.net/publication/254855179_Juggling_with_combinators",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T04:57:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "CND Aluminium – Giới thiệu công ty",
-      "url": "https://discuss.pytorch.org/t/cnd-aluminium-gi-i-thi-u-cong-ty/226373",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-16T03:57:55+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "I built an alternative DB ranking",
-      "url": "https://brandur.org/fragments/db-rankings",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T01:51:07+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-26T03:12:49.242124+00:00"
+  "collected_at": "2026-12-27T02:41:50.274826+00:00"
 }
