@@ -290,6 +290,160 @@
   ],
   "entries": [
     {
+      "title": "Vistara: Making CXL Real",
+      "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T21:23:09+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Dither Programming Language",
+      "url": "https://dither-lang.netlify.app",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T21:14:02+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Open CC-BY-4.0 Apple Silicon Benchmark Dataset (550,000+ Offline Multimodal Renders, M1 to M5 Ultra, 8 GB to 512 GB Unified Memory)",
+      "url": "https://discuss.pytorch.org/t/open-cc-by-4-0-apple-silicon-benchmark-dataset-550-000-offline-multimodal-renders-m1-to-m5-ultra-8-gb-to-512-gb-unified-memory/226558",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-27T18:30:17+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T18:10:59+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T18:09:04+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Random crops on one A100: when faster decoding barely changed DataLoader throughput",
+      "url": "https://discuss.pytorch.org/t/random-crops-on-one-a100-when-faster-decoding-barely-changed-dataloader-throughput/226548",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-27T17:06:58+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Spooky False Sharing at a Distance",
+      "url": "https://orlp.net/blog/spooky-false-sharing",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T17:05:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "url": "https://chunkofcoal.com/posts/gpu-json",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T16:49:14+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T16:16:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T14:37:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T13:50:58+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T13:49:48+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Adventures in hipsterland: trying out JJ",
+      "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T13:48:43+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "40C3: Model Citizens Streaming",
+      "url": "https://streaming.media.ccc.de/40c3",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T12:36:57+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "source_id": "simon",
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "source_id": "simon",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "conflagrate.software",
+      "url": "https://conflagrate.software",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T10:43:16+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Would you batch 3D patch reads in the Dataset or the storage layer?",
+      "url": "https://discuss.pytorch.org/t/would-you-batch-3d-patch-reads-in-the-dataset-or-the-storage-layer/226545",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-27T10:24:30+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "source_id": "simon",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+      "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T09:41:57+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Asahi Linux Progress Report: Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T09:33:17+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Rust’s LLM policy doesn’t work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "source_id": "lobsters",
+      "published_at": "2026-12-27T08:19:01+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "[sic] is by humans, for humans and about humans - statement of purpose",
       "url": "https://sic.pm/about/purpose",
       "source_id": "lobsters",
@@ -1814,160 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-17T16:31:14+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Correct Software II: What Went Wrong",
-      "url": "https://brooker.co.za/blog/2026/12/08/incorrectness.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-17T14:30:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What Are the Biggest Challenges in Optimizing Deep Learning Models for Real-World Applications?",
-      "url": "https://discuss.pytorch.org/t/what-are-the-biggest-challenges-in-optimizing-deep-learning-models-for-real-world-applications/226401",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-17T14:19:34+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Why a before-and-after check showed zero changes in our PyTorch self-distillation example",
-      "url": "https://discuss.pytorch.org/t/why-a-before-and-after-check-showed-zero-changes-in-our-pytorch-self-distillation-example/226399",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-17T14:17:48+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Introducing HTC, The Haskell Typechecker",
-      "url": "https://artingh.com/posts/introducing-htc/index.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-17T12:36:56+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "LSX - the first UNIX on a Microprocessor",
-      "url": "https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor",
-      "source_id": "lobsters",
-      "published_at": "2026-12-17T11:17:37+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks",
-      "source_id": "hamel",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Probably Set Up Security Keys",
-      "url": "https://www.lesswrong.com/posts/tquxZw73BZifo8sy7/probably-set-up-security-keys",
-      "source_id": "lesswrong",
-      "published_at": "2026-12-17T06:19:48+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "RIP, Kovacs",
-      "url": "https://aphyr.com/posts/432-rip-kovacs",
-      "source_id": "lobsters",
-      "published_at": "2026-12-17T06:02:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How do you tell if your DataLoader is starving the GPU?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-tell-if-your-dataloader-is-starving-the-gpu/226387",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-17T05:34:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How do you test prediction parity after exporting a PyTorch model?",
-      "url": "https://discuss.pytorch.org/t/how-do-you-test-prediction-parity-after-exporting-a-pytorch-model/226386",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-17T05:33:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl",
-      "source_id": "lobsters",
-      "published_at": "2026-12-17T02:37:41+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
-      "source_id": "simon",
-      "published_at": "2026-12-17T01:02:01+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
-      "source_id": "simon",
-      "published_at": "2026-12-17T00:42:42+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T23:51:47+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "MariaDB Post-Auth RCE",
-      "url": "https://brosu.dev/posts/mariadb-postauth-rce",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T23:22:38+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T22:54:22+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-enrichments 0.7a0",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "source_id": "simon",
-      "published_at": "2026-12-16T22:37:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "source_id": "simon",
-      "published_at": "2026-12-16T22:17:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
-      "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T21:47:54+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Faster Program Loading on Linux",
-      "url": "https://arxiv.org/abs/2612.23814",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T21:17:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Feed readers have design issues",
-      "url": "https://dynomight.net/feed-readers",
-      "source_id": "lobsters",
-      "published_at": "2026-12-16T21:10:20+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Running seven-camera Cosmos Transfer 2.5 AV on four 24 GB GPUs",
-      "url": "https://discuss.pytorch.org/t/running-seven-camera-cosmos-transfer-2-5-av-on-four-24-gb-gpus/226383",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-16T20:52:07+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-27T02:41:50.274826+00:00"
+  "collected_at": "2026-12-28T03:01:31.747257+00:00"
 }
