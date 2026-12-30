@@ -290,6 +290,188 @@
   ],
   "entries": [
     {
+      "title": "String operations are evil (2025)",
+      "url": "https://boppreh.com/strings",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T03:20:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-dolby",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T02:23:47+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Latch",
+      "url": "https://latch.starlightnet.work",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T01:35:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "I'm Leaving GitHub, Personally",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T01:32:46+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "source_id": "simon",
+      "published_at": "2026-12-30T01:28:11+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "source_id": "simon",
+      "published_at": "2026-12-30T01:19:23+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://kpdyer.com/publications/dualcoll.pdf",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T22:27:32+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T22:02:02+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
+      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T21:27:00+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "glibc local privilege escalation bug",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T20:41:35+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The Birth of 386BSD",
+      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T20:24:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "source_id": "simon",
+      "published_at": "2026-12-29T20:24:35+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+      "url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T17:59:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T17:08:16+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "niri v26.12 released",
+      "url": "https://mastodon.online/@YaLTeR/117870110467920545",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T17:00:23+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How Quake 3 changed my life",
+      "url": "https://microfox.dev/blog/12-09-btx",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T16:55:25+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Why does validation loss change when I regroup the same tokens?",
+      "url": "https://discuss.pytorch.org/t/why-does-validation-loss-change-when-i-regroup-the-same-tokens/226583",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-29T16:11:36+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T15:20:08+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T15:03:43+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "deployhut: Deploy configs for sourcehut pages",
+      "url": "https://deployhut.site",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T13:33:45+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Building a statically typed shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T13:14:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Lite XL compiled into WebAssembly",
+      "url": "https://lite-xl.com/playground",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T10:44:57+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Why is everyone excited to be unemployed?",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T10:21:24+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Computer vision for oil spill detection",
+      "url": "https://discuss.pytorch.org/t/computer-vision-for-oil-spill-detection/226581",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-29T09:32:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Tips for git e-mail patch workflows in meli",
+      "url": "https://meli-email.org/posts/2026-12-28-Patch-workflow.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T08:43:37+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "HTML Cheat Sheet",
+      "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-29T05:58:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "The recovery of the Morris Worm's original source code, after 38 years",
       "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
       "source_id": "lobsters",
@@ -1786,188 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-19T02:07:26+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "OpenWrt: Changes to the Security Support Policy",
-      "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T02:05:49+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "byhand.website",
-      "url": "https://byhand.website",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T00:18:44+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "I think City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T23:51:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "A Cascaded Approach to Duplex Problems",
-      "url": "https://avartha.ai/blog/cascaded-approach-to-duplex",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T23:29:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T23:19:45+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T23:15:58+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Ultra-Portable Data Center: Part Three",
-      "url": "https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T22:11:08+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
-      "source_id": "simon",
-      "published_at": "2026-12-18T21:31:00+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "It took me 13 years to build a successor to Excel VBA",
-      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T21:14:25+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The Yugo Programming Language",
-      "url": "https://serjective.org/yugo",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T20:39:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Measuring PII redaction when every public test set is somebody's training data",
-      "url": "https://discuss.pytorch.org/t/measuring-pii-redaction-when-every-public-test-set-is-somebodys-training-data/226413",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-18T20:32:07+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
-      "source_id": "simon",
-      "published_at": "2026-12-18T19:58:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
-      "source_id": "simon",
-      "published_at": "2026-12-18T19:54:46+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "ijson-pyodide 3.6.0.post1",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
-      "source_id": "simon",
-      "published_at": "2026-12-18T17:30:39+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Git prepares for its 3.0 release",
-      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T17:15:24+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
-      "source_id": "simon",
-      "published_at": "2026-12-18T15:33:37+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The irony behind Anna's Archive shutdown",
-      "url": "https://carette.xyz/posts/money_vs_justice",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T13:50:31+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
-      "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T13:25:10+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What are you doing this weekend?",
-      "url": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T13:14:33+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
-      "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T13:07:48+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The ADHD simulator",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T11:40:34+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The resurrection of StaLIN",
-      "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T10:45:21+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Keeping a Windows gaming setup light next to a PyTorch dev environment?",
-      "url": "https://discuss.pytorch.org/t/keeping-a-windows-gaming-setup-light-next-to-a-pytorch-dev-environment/226411",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-18T10:38:29+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Virtualization Research on Microkernels",
-      "url": "https://pooladkhay.com/posts/virtualization-research-on-microkernels",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T10:19:46+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "8 years with Gleam",
-      "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T09:03:12+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "With Zen 6, AMD remains the memory-level parallelism champion",
-      "url": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion",
-      "source_id": "lobsters",
-      "published_at": "2026-12-18T08:12:37+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-29T04:47:40.158419+00:00"
+  "collected_at": "2026-12-30T03:36:14.575928+00:00"
 }
