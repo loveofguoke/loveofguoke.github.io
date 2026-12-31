@@ -290,6 +290,153 @@
   ],
   "entries": [
     {
+      "title": "Multistep Machines",
+      "url": "https://blog.cofree.coffee/2026-12-30-multistep-machines",
+      "source_id": "lobsters",
+      "published_at": "2026-12-31T03:00:43+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Introduction to Hyperdimensional Computing with Gistish",
+      "url": "https://alexalejandre.com/programming/lisp/gistish-intro",
+      "source_id": "lobsters",
+      "published_at": "2026-12-31T02:27:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What's under VLC's Santa Hat?",
+      "url": "https://priyavr.at/blog/vlc-santa-hat",
+      "source_id": "lobsters",
+      "published_at": "2026-12-31T01:31:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source_id": "lobsters",
+      "published_at": "2026-12-31T00:47:14+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "source_id": "lobsters",
+      "published_at": "2026-12-31T00:07:36+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T23:12:33+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T23:09:34+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Drawing 2D SDFs as if they were vector shapes",
+      "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T22:52:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Break or die",
+      "url": "https://fzakaria.com/2026/12/30/break-or-die",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T20:01:03+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Fonts can do WHAT?",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T17:38:27+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T17:33:10+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Benchmarking inference engines fairly: warmup, CUDA graph capture and prefix caching",
+      "url": "https://discuss.pytorch.org/t/benchmarking-inference-engines-fairly-warmup-cuda-graph-capture-and-prefix-caching/226597",
+      "source_id": "pytorch-forums",
+      "published_at": "2026-12-30T16:26:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
+      "url": "https://tomekw.com/clojure-licensing-gaps",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T15:06:20+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "London meetup - 24th Jan 2027",
+      "url": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T14:19:12+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T13:00:26+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "source_id": "simon",
+      "published_at": "2026-12-30T12:44:22+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+      "url": "https://kol-ot.org/en",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T12:10:24+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Upgrading SSH keys",
+      "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T12:03:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "The story of my reward check from Don Knuth",
+      "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T10:58:40+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T08:26:57+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "source_id": "lobsters",
+      "published_at": "2026-12-30T06:40:17+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "String operations are evil (2025)",
       "url": "https://boppreh.com/strings",
       "source_id": "lobsters",
@@ -1821,153 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-20T06:01:13+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby",
-      "source_id": "lobsters",
-      "published_at": "2026-12-20T05:42:33+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Adobe Must Die",
-      "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
-      "source_id": "lobsters",
-      "published_at": "2026-12-20T04:13:26+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Is this a pigeon? (×300)",
-      "url": "https://johnlian.net/posts/wingdex",
-      "source_id": "lobsters",
-      "published_at": "2026-12-20T02:30:47+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Brilliant Computer Chip Diné Weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-20T00:07:26+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
-      "source_id": "simon",
-      "published_at": "2026-12-19T23:56:01+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-      "source_id": "simon",
-      "published_at": "2026-12-19T21:53:24+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Nitrokey is now  FIDO Level 2 certified",
-      "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T21:14:39+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Are Alibaba's B300s in China?",
-      "url": "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
-      "source_id": "lesswrong",
-      "published_at": "2026-12-19T19:43:14+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
-      "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T19:15:33+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Linear scan register allocation in Datalog",
-      "url": "https://bernsteinbear.com/blog/lsra-datalog",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T17:59:56+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Are we over Electron yet?",
-      "url": "https://areweoverelectronyet.com",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T17:56:52+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Semantic Versioning is Dead",
-      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T15:55:05+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Progress on Fearless SIMD since v1.0",
-      "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T13:32:48+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-      "source_id": "raschka",
-      "published_at": "2026-12-19T12:51:30+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Now you can change GNOME default terminal",
-      "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T11:16:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T11:09:47+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "XMPP Channel Binding",
-      "url": "https://blog.prosody.im/channel-binding",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T10:50:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The internet didn't get worse, you just got old",
-      "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T07:54:43+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Practical Pigment Mixing for Digital Painting",
-      "url": "https://www.youtube.com/watch?v=_qa5iWdfNKg",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T07:07:07+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "What Was AlphaFold?",
-      "url": "https://blog.cappnc.org/blog/alphafold-part-two",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T02:15:37+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source_id": "lobsters",
-      "published_at": "2026-12-19T02:07:26+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2026-12-30T03:36:14.575928+00:00"
+  "collected_at": "2026-12-31T03:46:17.858911+00:00"
 }
