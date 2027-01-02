@@ -290,6 +290,104 @@
   ],
   "entries": [
     {
+      "title": "The synthesis of algorithmic systems (1966)",
+      "url": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+      "source_id": "lobsters",
+      "published_at": "2027-01-02T00:23:53+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source_id": "simon",
+      "published_at": "2027-01-01T23:58:18+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "A Lean introduction to dependent types",
+      "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T21:08:58+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "pg_statement_rollback v1.7 has been released",
+      "url": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T20:22:54+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Protecting Beliefs vs Pursuing Goals",
+      "url": "https://www.lesswrong.com/posts/hbxJHj3sAPT9LjLzJ/protecting-beliefs-vs-pursuing-goals",
+      "source_id": "lesswrong",
+      "published_at": "2027-01-01T19:38:22+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Lisp interpreter in SQL",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T18:54:41+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Doing more with less in the age of AI",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T18:20:05+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Qubes virtio-gpu Technical Preview",
+      "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T15:49:15+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T15:22:21+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How Can PyTorch Improve AI-Based Object Detection and Semantic Segmentation in Drone Imagery?",
+      "url": "https://discuss.pytorch.org/t/how-can-pytorch-improve-ai-based-object-detection-and-semantic-segmentation-in-drone-imagery/226611",
+      "source_id": "pytorch-forums",
+      "published_at": "2027-01-01T15:00:06+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Functor, Applicative, Monad",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T14:13:39+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "Solving Advent of Code “Amplification Circuit” in Co",
+      "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T11:47:46+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T11:16:13+00:00",
+      "status": "feed-candidate"
+    },
+    {
+      "title": "How software development lost its way, and how we can continue to make serious software",
+      "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software",
+      "source_id": "lobsters",
+      "published_at": "2027-01-01T08:33:43+00:00",
+      "status": "feed-candidate"
+    },
+    {
       "title": "Quoting Ben Collins",
       "url": "https://simonwillison.net/2027/Jan/1/ben-collins",
       "source_id": "simon",
@@ -1870,104 +1968,6 @@
       "source_id": "lobsters",
       "published_at": "2026-12-22T00:26:47+00:00",
       "status": "feed-candidate"
-    },
-    {
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
-      "source_id": "simon",
-      "published_at": "2026-12-21T23:59:32+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "source_id": "simon",
-      "published_at": "2026-12-21T23:47:39+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The Death of Flash",
-      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash",
-      "source_id": "lobsters",
-      "published_at": "2026-12-21T23:11:01+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Is It Still Worth Learning to Code in the Age of AI?",
-      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
-      "source_id": "raschka",
-      "published_at": "2026-12-21T23:10:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
-      "source_id": "raschka",
-      "published_at": "2026-12-21T22:53:28+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "False-positive AI flags on pre-ChatGPT student essays: how do you verify?",
-      "url": "https://discuss.pytorch.org/t/false-positive-ai-flags-on-pre-chatgpt-student-essays-how-do-you-verify/226448",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-21T22:08:40+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Lockfree Programming: A Mental Model (2023)",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "source_id": "lobsters",
-      "published_at": "2026-12-21T21:50:17+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Highlights from Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "source_id": "lobsters",
-      "published_at": "2026-12-21T21:44:53+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
-      "source_id": "simon",
-      "published_at": "2026-12-21T20:27:51+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Can a PyTorch hobbyist predict the best vacuum cleaner from sample data?",
-      "url": "https://discuss.pytorch.org/t/can-a-pytorch-hobbyist-predict-the-best-vacuum-cleaner-from-sample-data/226447",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-21T18:57:23+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "OpenWrt 25.12.7 - Service Release",
-      "url": "https://openwrt.org/releases/25.12/notes-25.12.7",
-      "source_id": "lobsters",
-      "published_at": "2026-12-21T18:36:17+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "The NetBSD Underneath Xen, NVMM and ZFS",
-      "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath",
-      "source_id": "lobsters",
-      "published_at": "2026-12-21T16:32:04+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "Who’s currently training or planning to train their own AI model?",
-      "url": "https://discuss.pytorch.org/t/who-s-currently-training-or-planning-to-train-their-own-ai-model/226445",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-21T16:07:46+00:00",
-      "status": "feed-candidate"
-    },
-    {
-      "title": "How would you normalize complex 5G uplink tensors without losing spatial information?",
-      "url": "https://discuss.pytorch.org/t/how-would-you-normalize-complex-5g-uplink-tensors-without-losing-spatial-information/226441",
-      "source_id": "pytorch-forums",
-      "published_at": "2026-12-21T15:58:01+00:00",
-      "status": "feed-candidate"
     }
   ],
   "feed_status": {
@@ -2036,5 +2036,5 @@
       "message": "无订阅源，按需人工复核"
     }
   },
-  "collected_at": "2027-01-01T03:53:13.048553+00:00"
+  "collected_at": "2027-01-02T03:34:08.465168+00:00"
 }
